@@ -2,8 +2,7 @@ from rule_builder.field_resolvers import FromOption
 from rule_builder.rules import Has, HasAll, Rule
 
 from worlds.generic.Rules import add_item_rule
-from .. import Data
-from ..Locations import doorway_into_room_name, get_event_locations_by_group, get_locations_by_group
+from ..Locations import get_event_locations_by_group, get_locations_by_group
 from ..Locations import world_of_region
 from ..Items import item_name_groups
 from ..Options import Day2Materials
@@ -102,13 +101,15 @@ def build_entrance_rules() -> dict[str, Rule]:
     }
 
 
-def build_doorway_rules(room_rules: dict[str, Rule]) -> dict[str, Rule]:
-    doorway_rules = {}
-    for row in Data.entrances:
-        room = row["From Region"]
-        if room in room_rules:
-            doorway_rules[doorway_into_room_name(row["Entrance Name"])] = room_rules[room]
-    return doorway_rules
+def add_room_rules(kh1world, location_rules: dict[str, Rule], entrance_rules: dict[str, Rule]) -> None:
+    room_rules = traverse_town.build_room_rules()
+    room_rules.update(wonderland.build_room_rules())
+    for room_name, room_rule in room_rules.items():
+        room = kh1world.get_region(room_name)
+        for location in room.locations:
+            add_location_rule(location_rules, location.name, room_rule)
+        for exit in room.exits:
+            add_location_rule(entrance_rules, exit.name, room_rule)
 
 
 def build_rule_dicts(kh1world) -> tuple[dict[str, Rule], dict[str, Rule]]:
@@ -123,8 +124,7 @@ def build_rule_dicts(kh1world) -> tuple[dict[str, Rule], dict[str, Rule]]:
     entrance_rules = build_entrance_rules()
     entrance_rules.update(traverse_town.build_door_rules())
     entrance_rules.update(wonderland.build_door_rules())
-    entrance_rules.update(build_doorway_rules(traverse_town.build_room_rules()))
-    entrance_rules.update(build_doorway_rules(wonderland.build_room_rules()))
+    add_room_rules(kh1world, location_rules, entrance_rules)
     return location_rules, entrance_rules
 
 

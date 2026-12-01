@@ -64,18 +64,6 @@ def world_of_region(region: str) -> str:
     return region_worlds.get(region, region)
 
 
-def doorway_region_name(entrance_name: str) -> str:
-    return entrance_name + " (Doorway)"
-
-
-def doorway_into_room_name(entrance_name: str) -> str:
-    return doorway_region_name(entrance_name) + " Into Room"
-
-
-def doorway_out_of_room_name(entrance_name: str) -> str:
-    return doorway_region_name(entrance_name) + " Out Of Room"
-
-
 location_table: Dict[str, KH1LocationData] = build_location_table(Data.locations)
 event_location_table: Dict[str, KH1LocationData] = build_event_location_table(Data.events)
 location_name_groups: Dict[str, Set[str]] = build_location_name_groups(location_table)
