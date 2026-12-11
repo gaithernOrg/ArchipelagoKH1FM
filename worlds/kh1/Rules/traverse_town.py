@@ -16,6 +16,7 @@ def build_rules(kh1world) -> dict[str, Rule]:
     item_workshop = has_item_workshop_rule()
     secret_waterway_rule = Has("Red Trinity")
     synth_items_rule = HasAllCounts({"Orichalcum": 17, "Mythril": 16}) & item_workshop
+    sniperwild_rule = Has("Red Trinity") & Has("Mushu")
 
     inner_normal = (
         DUMBO_SUMMON
@@ -157,5 +158,5 @@ def build_rules(kh1world) -> dict[str, Rule]:
         "Traverse Town Synth Item 32": synth_items_rule,
         "Traverse Town Synth Item 33": synth_items_rule,
         "Traverse Town Red Room White Mushroom Fire x3 Reward": HasAll("Red Trinity", "Progressive Fire"),
-        "Traverse Town 2nd District Sniperwild 30th Defeated Reward": Has("Red Trinity"),
+        "Traverse Town 2nd District Sniperwild 30th Defeated Reward": sniperwild_rule,
     }
