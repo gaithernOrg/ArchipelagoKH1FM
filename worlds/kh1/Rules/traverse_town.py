@@ -16,7 +16,7 @@ def build_rules(kh1world) -> dict[str, Rule]:
     item_workshop = has_item_workshop_rule()
     secret_waterway_rule = Has("Red Trinity")
     synth_items_rule = HasAllCounts({"Orichalcum": 17, "Mythril": 16}) & item_workshop
-    sniperwild_rule = Has("Red Trinity") & Has("Mushu")
+    sniperwild_rule = Has("Red Trinity") & (Has("Mushu") | Has("Progressive Blizzard", count=3))
 
     inner_normal = (
         DUMBO_SUMMON
