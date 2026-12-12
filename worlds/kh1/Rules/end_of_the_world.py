@@ -14,7 +14,7 @@ def build_rules() -> dict[str, Rule]:
     )
     world_terminus_agrabah_chest_rule = by_difficulty(
         beginner=HIGH_JUMP,
-        proud=DUMBO_SKIP & (GLIDE | Has("Summon Anywhere")),
+        proud=DUMBO_SKIP & Has("Summon Anywhere"),
     )
 
     return {
