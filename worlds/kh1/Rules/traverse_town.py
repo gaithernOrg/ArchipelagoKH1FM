@@ -92,6 +92,7 @@ def build_rules(kh1world) -> dict[str, Rule]:
     opposite_armor_defeated = Has("Traverse Town 2nd District Opposite Armor Defeated")
     exposed_wires_powered = Has("Traverse Town 3rd District Thunder on Exposed Wires")
     synth_items_rule = HasAllCounts({"Orichalcum": 17, "Mythril": 16})
+    sniperwild_rule = opposite_armor_defeated & (Has("Mushu") | Has("Progressive Blizzard", count=3))
 
     inner_normal = (
         DUMBO_SUMMON
@@ -216,7 +217,7 @@ def build_rules(kh1world) -> dict[str, Rule]:
         "Traverse Town Synth Item 32": synth_items_rule,
         "Traverse Town Synth Item 33": synth_items_rule,
         "Traverse Town Red Room White Mushroom Fire x3 Reward": opposite_armor_defeated & Has("Progressive Fire"),
-        "Traverse Town 2nd District Sniperwild 30th Defeated Reward": opposite_armor_defeated,
+        "Traverse Town 2nd District Sniperwild 30th Defeated Reward": sniperwild_rule,
         "Traverse Town Defeat Guard Armor 500 Munny Reward": guard_armor_defeated,
         "Traverse Town Defeat Guard Armor Dodge Roll Event": guard_armor_defeated,
         "Traverse Town Defeat Guard Armor Fire Event": guard_armor_defeated,
