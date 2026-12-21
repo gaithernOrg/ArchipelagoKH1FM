@@ -880,8 +880,8 @@ class FrostbiteAugment(DefaultOnToggle):
     """
     If on, Frostbite can be given to Heartless types when enemy augments are on.
 
-    While Sora is near an enemy, he slowly turns blue. Once he is fully blue he is frozen in ice for 3 seconds.
-    Turning blue takes 3 seconds. One blizzard resistance accessory makes it take 6 seconds, and two (or a Shiva Belt) make Sora immune.
+    While Sora is near an enemy, he turns blue. Once he is fully blue he is frozen in ice for 3 seconds.
+    Turning blue takes 1 second. One blizzard resistance accessory makes it take 2 seconds, and two (or a Shiva Belt) make Sora immune.
     When Sora moves away, the blue fades at the same rate.
     """
     display_name = "Frostbite"
@@ -987,6 +987,52 @@ class UnaugmentedHeartless(Toggle):
     If on, a Heartless type can also roll to have no augment, so some Heartless types stay normal.
     """
     display_name = "Unaugmented Heartless"
+
+class BossAugments(Toggle):
+    """
+    If on, each boss is given one boss augment from the boss augments turned on below, which changes how the fight plays.
+
+    A boss has the same augment every time it is fought. Both Parasite Cage fights share one augment, and so do both Sabor fights.
+    """
+    display_name = "Boss Augments"
+
+class SuperbossAugments(DefaultOnToggle):
+    """
+    If on, superbosses (Kurt Zisa, Phantom, Ice Titan, Sephiroth and Unknown) are given boss augments too when boss augments are on.
+    """
+    display_name = "Superboss Augments"
+
+class EnragedAugment(DefaultOnToggle):
+    """
+    If on, Enraged can be given to bosses when boss augments are on.
+
+    Once the boss is down to half HP, it turns red and deals double damage.
+    """
+    display_name = "Enraged"
+
+class WardingAugment(DefaultOnToggle):
+    """
+    If on, Warding can be given to bosses when boss augments are on.
+
+    The boss is see-through and takes no damage from Sora. A yellow ring wanders around the boss; standing in it for 2 seconds breaks the shield for 10 seconds.
+    """
+    display_name = "Warding"
+
+class HuntingAugment(DefaultOnToggle):
+    """
+    If on, Hunting can be given to bosses when boss augments are on.
+
+    A blue ring chases Sora. While he stands in it, he turns blue like with Frostbite, and once he is fully blue he is frozen in ice for 3 seconds. Blizzard resistance slows this down, like with Frostbite.
+    """
+    display_name = "Hunting"
+
+class MeteorAugment(DefaultOnToggle):
+    """
+    If on, Meteor can be given to bosses when boss augments are on.
+
+    Every 2 seconds, three meteors fall near Sora, one after another. Each one is marked by a red ring on the ground and knocks Sora away when it lands. Fire resistance reduces the damage.
+    """
+    display_name = "Meteor"
 
 @dataclass
 class KH1Options(PerGameCommonOptions):
@@ -1094,6 +1140,12 @@ class KH1Options(PerGameCommonOptions):
     charged_augment: ChargedAugment
     scorching_augment: ScorchingAugment
     unaugmented_heartless: UnaugmentedHeartless
+    boss_augments: BossAugments
+    superboss_augments: SuperbossAugments
+    enraged_augment: EnragedAugment
+    warding_augment: WardingAugment
+    hunting_augment: HuntingAugment
+    meteor_augment: MeteorAugment
     
 
 kh1_option_groups = [
@@ -1201,6 +1253,14 @@ kh1_option_groups = [
         ChargedAugment,
         ScorchingAugment,
         UnaugmentedHeartless,
+    ]),
+    OptionGroup("Boss Augments", [
+        BossAugments,
+        SuperbossAugments,
+        EnragedAugment,
+        WardingAugment,
+        HuntingAugment,
+        MeteorAugment,
     ]),
     OptionGroup("Misc", [
         StartingWorlds,

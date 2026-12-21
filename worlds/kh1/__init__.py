@@ -19,6 +19,7 @@ from .Data import PARTY_LEVEL_UP_CODES, VANILLA_PARTY_LEVEL_UPS
 from .Data import VANILLA_WEAPON_STATS, WEAPON_STAT_NAMES
 from .Data import DOOR_KEY_LOCATIONS, ITEMS_NOT_NEEDED_BY_LOGIC_DIFFICULTY
 from .Data import ENEMY_AUGMENT_HEARTLESS
+from .Data import ENEMY_AUGMENT_BOSSES, ENEMY_AUGMENT_SUPERBOSSES
 
 
 class KH1Web(WebWorld):
@@ -77,6 +78,7 @@ class KH1World(World):
         self.force_bundles_for_stacking_world_items()
         self.force_puppy_value_for_vanilla_puppies()
         self.force_enemy_augments_off_without_augments()
+        self.force_boss_augments_off_without_augments()
         self.get_enemy_augments()
         self.exclude_content()
 
@@ -204,6 +206,11 @@ class KH1World(World):
         if self.options.enemy_augments and not self.get_allowed_enemy_augments():
             self.log_option_change("Enemy Augments", True, False)
             self.options.enemy_augments.value = False
+
+    def force_boss_augments_off_without_augments(self) -> None:
+        if self.options.boss_augments and not self.get_allowed_boss_augments():
+            self.log_option_change("Boss Augments", True, False)
+            self.options.boss_augments.value = False
 
     def exclude_content(self) -> None:
         if self.options.exclude_super_bosses:
@@ -685,21 +692,40 @@ class KH1World(World):
                 allowed_augments.append(augment_name)
         return allowed_augments
 
+    def get_allowed_boss_augments(self) -> list[str]:
+        augment_options = {
+            "enraged": self.options.enraged_augment,
+            "warding": self.options.warding_augment,
+            "hunting": self.options.hunting_augment,
+            "meteor": self.options.meteor_augment,
+        }
+        allowed_augments = []
+        for augment_name, option in augment_options.items():
+            if option:
+                allowed_augments.append(augment_name)
+        return allowed_augments
+
     def get_enemy_augments(self) -> dict[str, str]:
         if self.enemy_augments is None:
             self.enemy_augments = {}
             if self.options.enemy_augments:
                 self.roll_enemy_augments(self.enemy_augments)
+            if self.options.boss_augments:
+                self.roll_boss_augments(self.enemy_augments)
         return self.enemy_augments
 
     def write_spoiler(self, spoiler_handle) -> None:
-        if not self.options.enemy_augments:
-            return
         enemy_augments = self.get_enemy_augments()
-        spoiler_handle.write(f"\n\nEnemy Augments ({self.player_name}):\n")
-        for heartless, character_id in ENEMY_AUGMENT_HEARTLESS.items():
-            augment = enemy_augments.get(str(character_id), "none")
-            spoiler_handle.write(f"{heartless}: {augment.capitalize()}\n")
+        if self.options.enemy_augments:
+            spoiler_handle.write(f"\n\nEnemy Augments ({self.player_name}):\n")
+            for heartless, character_id in ENEMY_AUGMENT_HEARTLESS.items():
+                augment = enemy_augments.get(str(character_id), "none")
+                spoiler_handle.write(f"{heartless}: {augment.capitalize()}\n")
+        if self.options.boss_augments:
+            spoiler_handle.write(f"\n\nBoss Augments ({self.player_name}):\n")
+            for boss, character_id in ENEMY_AUGMENT_BOSSES.items():
+                augment = enemy_augments.get(str(character_id), "none")
+                spoiler_handle.write(f"{boss}: {augment.capitalize()}\n")
 
     def roll_enemy_augments(self, enemy_augments: dict[str, str]) -> None:
         possible_rolls = self.get_allowed_enemy_augments()
@@ -709,6 +735,13 @@ class KH1World(World):
             roll = self.random.choice(possible_rolls)
             if roll != "none":
                 enemy_augments[str(character_id)] = roll
+
+    def roll_boss_augments(self, enemy_augments: dict[str, str]) -> None:
+        possible_rolls = self.get_allowed_boss_augments()
+        for boss, character_id in ENEMY_AUGMENT_BOSSES.items():
+            if boss in ENEMY_AUGMENT_SUPERBOSSES and not self.options.superboss_augments:
+                continue
+            enemy_augments[str(character_id)] = self.random.choice(possible_rolls)
 
     def get_sora_level_ups(self) -> dict[int, int]:
         if self.sora_level_ups is None:
@@ -779,6 +812,7 @@ class KH1World(World):
             "auto_save": bool(self.options.auto_save),
             "bad_kingdom_key": bool(self.options.bad_kingdom_key),
             "beep_hack": bool(self.options.beep_hack),
+            "boss_augments": bool(self.options.boss_augments),
             "consistent_finishers": bool(self.options.consistent_finishers),
             "cups_standard": int(self.options.cups_standard.value),
             "cups_solo_time_trial": int(self.options.cups_solo_time_trial.value),

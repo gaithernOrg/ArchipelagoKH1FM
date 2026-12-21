@@ -40,6 +40,7 @@ spells = load_rows("spells.csv")
 level_up_stats = load_rows("level_up_stats.csv")
 party_level_ups = load_rows("party_level_ups.csv")
 enemy_augment_heartless = load_rows("enemy_augment_heartless.csv")
+enemy_augment_bosses = load_rows("enemy_augment_bosses.csv")
 
 char_to_kh = load_rows("char_to_kh.csv", "utf-8")
 item_help = load_rows("item_help.csv", "utf-8")
@@ -62,6 +63,8 @@ VANILLA_LEVEL_UP_STATS = {int(row["level"]): row["item"] for row in level_up_sta
 VANILLA_PARTY_LEVEL_UPS = group_rows_by_character(party_level_ups)
 VANILLA_WEAPON_STATS = group_rows_by_character(weapon_stats)
 ENEMY_AUGMENT_HEARTLESS = {row["heartless"]: int(row["character_id"]) for row in enemy_augment_heartless}
+ENEMY_AUGMENT_BOSSES = {row["boss"]: int(row["character_id"]) for row in enemy_augment_bosses}
+ENEMY_AUGMENT_SUPERBOSSES = [row["boss"] for row in enemy_augment_bosses if row["superboss"] == "true"]
 WEAPON_ITEM_HELP_START = {"Sora": 80, "Donald": 102, "Goofy": 118}
 WEAPON_STAT_NAMES = ["STR", "CRR", "CRB", "REC", "MP"]
 

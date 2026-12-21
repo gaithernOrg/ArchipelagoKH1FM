@@ -1,0 +1,33 @@
+boss,character_id,superboss
+Darkside,400,false
+Guard Armor,401,false
+Opposite Armor,402,false
+Trickmaster,404,false
+Stealth Sneak,405,false
+Pot Centipede,407,false
+Parasite Cage,408,false
+Anti-Sora,410,false
+World of Chaos,413,false
+Behemoth,329,false
+Clayton,500,false
+Jafar,501,false
+Genie Jafar,502,false
+Rock Titan,503,false
+Cerberus,505,false
+Sabor,506,false
+Ursula,521,false
+Giant Ursula,507,false
+Oogie Boogie,511,false
+Captain Hook,512,false
+Hades,516,false
+Maleficent,529,false
+Dragon Maleficent,513,false
+Riku,531,false
+Ansem-Riku,532,false
+Chernabog,514,false
+Ansem,536,false
+Kurt Zisa,411,true
+Phantom,409,true
+Ice Titan,504,true
+Sephiroth,538,true
+Unknown,539,true
