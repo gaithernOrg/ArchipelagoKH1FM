@@ -18,6 +18,7 @@ from .Data import VANILLA_LEVEL_UP_STATS, WORLD_KEY_ITEMS
 from .Data import PARTY_LEVEL_UP_CODES, VANILLA_PARTY_LEVEL_UPS
 from .Data import VANILLA_WEAPON_STATS, WEAPON_STAT_NAMES
 from .Data import DOOR_KEY_LOCATIONS, ITEMS_NOT_NEEDED_BY_LOGIC_DIFFICULTY
+from .Data import ENEMY_AUGMENT_HEARTLESS
 
 
 class KH1Web(WebWorld):
@@ -68,12 +69,15 @@ class KH1World(World):
         self.sora_level_ups = None
         self.party_level_ups = None
         self.weapon_stats = None
+        self.enemy_augments = None
 
     def generate_early(self):
         self.sort_lucky_emblem_counts()
         self.sort_raft_material_counts()
         self.force_bundles_for_stacking_world_items()
         self.force_puppy_value_for_vanilla_puppies()
+        self.force_enemy_augments_off_without_augments()
+        self.get_enemy_augments()
         self.exclude_content()
 
     def create_regions(self):
@@ -195,6 +199,11 @@ class KH1World(World):
             self.log_option_change("Puppy Value", self.options.puppy_value.value, 3)
             self.options.puppy_value.value = 3
 
+
+    def force_enemy_augments_off_without_augments(self) -> None:
+        if self.options.enemy_augments and not self.get_allowed_enemy_augments():
+            self.log_option_change("Enemy Augments", True, False)
+            self.options.enemy_augments.value = False
 
     def exclude_content(self) -> None:
         if self.options.exclude_super_bosses:
@@ -648,6 +657,59 @@ class KH1World(World):
                     self.spell_effectiveness[i] = max(int(effectiveness * cost / vanilla_cost + 0.5), 1)
         return self.spell_effectiveness
 
+    def get_allowed_enemy_augments(self) -> list[str]:
+        augment_options = {
+            "fortified": self.options.fortified_augment,
+            "mighty": self.options.mighty_augment,
+            "swift": self.options.swift_augment,
+            "unflinching": self.options.unflinching_augment,
+            "ghostly": self.options.ghostly_augment,
+            "tiny": self.options.tiny_augment,
+            "frostbite": self.options.frostbite_augment,
+            "venomous": self.options.venomous_augment,
+            "bursting": self.options.bursting_augment,
+            "draining": self.options.draining_augment,
+            "leeching": self.options.leeching_augment,
+            "sanguine": self.options.sanguine_augment,
+            "vengeful": self.options.vengeful_augment,
+            "thorns": self.options.thorns_augment,
+            "blinking": self.options.blinking_augment,
+            "storming": self.options.storming_augment,
+            "electrified": self.options.electrified_augment,
+            "charged": self.options.charged_augment,
+            "scorching": self.options.scorching_augment,
+        }
+        allowed_augments = []
+        for augment_name, option in augment_options.items():
+            if option:
+                allowed_augments.append(augment_name)
+        return allowed_augments
+
+    def get_enemy_augments(self) -> dict[str, str]:
+        if self.enemy_augments is None:
+            self.enemy_augments = {}
+            if self.options.enemy_augments:
+                self.roll_enemy_augments(self.enemy_augments)
+        return self.enemy_augments
+
+    def write_spoiler(self, spoiler_handle) -> None:
+        if not self.options.enemy_augments:
+            return
+        enemy_augments = self.get_enemy_augments()
+        spoiler_handle.write(f"\n\nEnemy Augments ({self.player_name}):\n")
+        for heartless, character_id in ENEMY_AUGMENT_HEARTLESS.items():
+            augment = enemy_augments.get(str(character_id), "none")
+            spoiler_handle.write(f"{heartless}: {augment.capitalize()}\n")
+
+    def roll_enemy_augments(self, enemy_augments: dict[str, str]) -> None:
+        possible_rolls = self.get_allowed_enemy_augments()
+        if self.options.unaugmented_heartless:
+            possible_rolls.append("none")
+        for character_id in ENEMY_AUGMENT_HEARTLESS.values():
+            roll = self.random.choice(possible_rolls)
+            if roll != "none":
+                enemy_augments[str(character_id)] = roll
+
     def get_sora_level_ups(self) -> dict[int, int]:
         if self.sora_level_ups is None:
             stats = list(VANILLA_LEVEL_UP_STATS.values())
@@ -728,6 +790,7 @@ class KH1World(World):
             "donald_weapon_stats": str(self.options.donald_weapon_stats.current_key),
             "early_skip": bool(self.options.early_skip),
             "end_of_the_world_unlock": str(self.options.end_of_the_world_unlock.current_key),
+            "enemy_augments": bool(self.options.enemy_augments),
             "exclude_atlantica": bool(self.options.exclude_atlantica),
             "exclude_cups": bool(self.options.exclude_cups),
             "exclude_hundred_acre_wood": bool(self.options.exclude_hundred_acre_wood),

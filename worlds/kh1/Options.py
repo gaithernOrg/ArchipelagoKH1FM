@@ -820,6 +820,174 @@ class OffWorldItems(Choice):
     option_progression = 2
     default = 0
 
+class EnemyAugments(Toggle):
+    """
+    If on, each Heartless type is given one augment from the augments turned on below, which changes how it fights.
+
+    Every Heartless of that type has the same augment for the whole seed. Bosses and rare Heartless are never augmented.
+    """
+    display_name = "Enemy Augments"
+
+class FortifiedAugment(DefaultOnToggle):
+    """
+    If on, Fortified can be given to Heartless types when enemy augments are on.
+
+    Enemies have double HP and are larger.
+    """
+    display_name = "Fortified"
+
+class MightyAugment(DefaultOnToggle):
+    """
+    If on, Mighty can be given to Heartless types when enemy augments are on.
+
+    Enemies deal double damage.
+    """
+    display_name = "Mighty"
+
+class SwiftAugment(DefaultOnToggle):
+    """
+    If on, Swift can be given to Heartless types when enemy augments are on.
+
+    Enemies move and attack twice as fast.
+    """
+    display_name = "Swift"
+
+class UnflinchingAugment(DefaultOnToggle):
+    """
+    If on, Unflinching can be given to Heartless types when enemy augments are on.
+
+    Enemies don't flinch when hit, unless the hit defeats them.
+    """
+    display_name = "Unflinching"
+
+class GhostlyAugment(DefaultOnToggle):
+    """
+    If on, Ghostly can be given to Heartless types when enemy augments are on.
+
+    Enemies are see-through, and Sora can walk through them.
+    """
+    display_name = "Ghostly"
+
+class TinyAugment(DefaultOnToggle):
+    """
+    If on, Tiny can be given to Heartless types when enemy augments are on.
+
+    Enemies are smaller.
+    """
+    display_name = "Tiny"
+
+class FrostbiteAugment(DefaultOnToggle):
+    """
+    If on, Frostbite can be given to Heartless types when enemy augments are on.
+
+    While Sora is near an enemy, he slowly turns blue. Once he is fully blue he is frozen in ice for 3 seconds.
+    Turning blue takes 3 seconds. One blizzard resistance accessory makes it take 6 seconds, and two (or a Shiva Belt) make Sora immune.
+    When Sora moves away, the blue fades at the same rate.
+    """
+    display_name = "Frostbite"
+
+class VenomousAugment(DefaultOnToggle):
+    """
+    If on, Venomous can be given to Heartless types when enemy augments are on.
+
+    When an enemy hits Sora, he is poisoned and loses 1 HP every half second for 4 seconds. Poison never takes Sora below 1 HP.
+    """
+    display_name = "Venomous"
+
+class BurstingAugment(DefaultOnToggle):
+    """
+    If on, Bursting can be given to Heartless types when enemy augments are on.
+
+    When an enemy is defeated near Sora, he is poisoned and loses 1 HP every half second for 4 seconds. Poison never takes Sora below 1 HP.
+    """
+    display_name = "Bursting"
+
+class DrainingAugment(DefaultOnToggle):
+    """
+    If on, Draining can be given to Heartless types when enemy augments are on.
+
+    When an enemy hits Sora, he loses 1 MP.
+    """
+    display_name = "Draining"
+
+class LeechingAugment(DefaultOnToggle):
+    """
+    If on, Leeching can be given to Heartless types when enemy augments are on.
+
+    When an enemy hits Sora, it heals to full HP.
+    """
+    display_name = "Leeching"
+
+class SanguineAugment(DefaultOnToggle):
+    """
+    If on, Sanguine can be given to Heartless types when enemy augments are on.
+
+    When an enemy is defeated, the other enemies around are healed to full HP.
+    """
+    display_name = "Sanguine"
+
+class VengefulAugment(DefaultOnToggle):
+    """
+    If on, Vengeful can be given to Heartless types when enemy augments are on.
+
+    When an enemy is defeated, the other enemies around become Mighty or Swift.
+    """
+    display_name = "Vengeful"
+
+class ThornsAugment(DefaultOnToggle):
+    """
+    If on, Thorns can be given to Heartless types when enemy augments are on.
+
+    When Sora hits an enemy up close, he loses 1 HP. Thorns never take Sora below 1 HP.
+    """
+    display_name = "Thorns"
+
+class BlinkingAugment(DefaultOnToggle):
+    """
+    If on, Blinking can be given to Heartless types when enemy augments are on.
+
+    When Sora hits an enemy, it teleports away from him.
+    """
+    display_name = "Blinking"
+
+class StormingAugment(DefaultOnToggle):
+    """
+    If on, Storming can be given to Heartless types when enemy augments are on.
+
+    While an enemy is in the room, lightning strikes where Sora stands every few seconds, after a short warning. Thunder resistance reduces the damage.
+    """
+    display_name = "Storming"
+
+class ElectrifiedAugment(DefaultOnToggle):
+    """
+    If on, Electrified can be given to Heartless types when enemy augments are on.
+
+    When an enemy hits Sora, he is shocked and flinches 5 times. One thunder resistance accessory lowers this to 1 flinch, and two (or a Ramuh Belt) make Sora immune.
+    """
+    display_name = "Electrified"
+
+class ChargedAugment(DefaultOnToggle):
+    """
+    If on, Charged can be given to Heartless types when enemy augments are on.
+
+    When an enemy is defeated near Sora, he is shocked and flinches 5 times. One thunder resistance accessory lowers this to 1 flinch, and two (or a Ramuh Belt) make Sora immune.
+    """
+    display_name = "Charged"
+
+class ScorchingAugment(DefaultOnToggle):
+    """
+    If on, Scorching can be given to Heartless types when enemy augments are on.
+
+    When an enemy hits Sora, he catches fire for 5 seconds and his MP slowly burns away. Each dodge roll takes 1 second off the fire. One fire resistance accessory lowers this to 2 seconds, and two (or an Ifrit Belt) make Sora immune.
+    """
+    display_name = "Scorching"
+
+class UnaugmentedHeartless(Toggle):
+    """
+    If on, a Heartless type can also roll to have no augment, so some Heartless types stay normal.
+    """
+    display_name = "Unaugmented Heartless"
+
 @dataclass
 class KH1Options(PerGameCommonOptions):
     final_rest_door_key: FinalRestDoorKey
@@ -905,6 +1073,27 @@ class KH1Options(PerGameCommonOptions):
     accessory_augments: AccessoryAugments
     augment_abilities_from_pool: AugmentAbilitiesFromPool
     off_world_items: OffWorldItems
+    enemy_augments: EnemyAugments
+    fortified_augment: FortifiedAugment
+    mighty_augment: MightyAugment
+    swift_augment: SwiftAugment
+    unflinching_augment: UnflinchingAugment
+    ghostly_augment: GhostlyAugment
+    tiny_augment: TinyAugment
+    frostbite_augment: FrostbiteAugment
+    venomous_augment: VenomousAugment
+    bursting_augment: BurstingAugment
+    draining_augment: DrainingAugment
+    leeching_augment: LeechingAugment
+    sanguine_augment: SanguineAugment
+    vengeful_augment: VengefulAugment
+    thorns_augment: ThornsAugment
+    blinking_augment: BlinkingAugment
+    storming_augment: StormingAugment
+    electrified_augment: ElectrifiedAugment
+    charged_augment: ChargedAugment
+    scorching_augment: ScorchingAugment
+    unaugmented_heartless: UnaugmentedHeartless
     
 
 kh1_option_groups = [
@@ -989,6 +1178,29 @@ kh1_option_groups = [
         Unskippable,
         AutoSave,
         WarpAnywhere,
+    ]),
+    OptionGroup("Enemy Augments", [
+        EnemyAugments,
+        FortifiedAugment,
+        MightyAugment,
+        SwiftAugment,
+        UnflinchingAugment,
+        GhostlyAugment,
+        TinyAugment,
+        FrostbiteAugment,
+        VenomousAugment,
+        BurstingAugment,
+        DrainingAugment,
+        LeechingAugment,
+        SanguineAugment,
+        VengefulAugment,
+        ThornsAugment,
+        BlinkingAugment,
+        StormingAugment,
+        ElectrifiedAugment,
+        ChargedAugment,
+        ScorchingAugment,
+        UnaugmentedHeartless,
     ]),
     OptionGroup("Misc", [
         StartingWorlds,

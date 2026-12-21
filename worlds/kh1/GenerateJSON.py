@@ -61,6 +61,9 @@ def generate_json(world, output_directory):
         "UK_sysmsg.binl":             generate_sysmsg(world.get_mp_costs()),
         "icon.png":                   pkgutil.get_data(__name__, "icons/mod_icon.png"),
     }
+    if world.options.enemy_augments:
+        files["enemy_augments.json"] = json.dumps(world.get_enemy_augments())
+        files["mod.yml"] = get_mod_yml(settings) + ENEMY_AUGMENTS_MOD_YML_ASSET
 
     mod = KH1Container(files, mod_dir, output_directory, world.player,
             world.multiworld.get_file_safe_player_name(world.player))
@@ -176,6 +179,12 @@ assets:
   method: copy
   source:
     - name: UK_sysmsg.binl"""
+
+ENEMY_AUGMENTS_MOD_YML_ASSET = """
+- name: scripts/io_packages/json/enemy_augments.json
+  method: copy
+  source:
+    - name: enemy_augments.json"""
 
 def get_settings(world):
     settings = world.fill_slot_data()
