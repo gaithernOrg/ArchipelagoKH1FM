@@ -822,177 +822,43 @@ class OffWorldItems(Choice):
 
 class EnemyAugments(Toggle):
     """
-    If on, each Heartless type is given one augment from the augments turned on below, which changes how it fights.
+    If on, each Heartless type is given one augment, which changes how it fights.
 
-    Every Heartless of that type has the same augment for the whole seed. Bosses and rare Heartless are never augmented.
+    The augment only shows up on champions: in every wave of Heartless, one is picked as the champion, always from the type with the fewest Heartless in that wave. A champion that is alone in its wave never gets Sanguine or Bursting, which need other Heartless around: it gets another augment from the seed instead. It has its type's augment, 300 more HP plus twice its normal HP, deals double damage, never flinches, can't be stopped, and takes Gravity like a boss. The rest of the wave is normal.
+    Bosses and rare Heartless are never champions.
+
+    The augments:
+    - Fortified: double HP, and larger.
+    - Mighty: double damage.
+    - Swift: moves and attacks twice as fast.
+    - Ghostly: see-through, and Sora can walk through it.
+    - Tiny: smaller.
+    - Frostbite: while Sora is near it, he turns blue, and once fully blue he is frozen for 3 seconds. Blizzard resistance slows this down; two accessories (or a Shiva Belt) make Sora immune.
+    - Venomous: its hits poison Sora (1 HP every half second for 4 seconds, never below 1 HP).
+    - Bursting: while it is alive, every other Heartless defeated poisons Sora.
+    - Draining: its hits take 1 MP.
+    - Leeching: its hits heal it to full HP.
+    - Sanguine: a red ring around it; other Heartless inside the ring heal a fifth of their max HP every second.
+    - Vengeful: once it is the last Heartless left alive, it turns red, hits twice as hard and moves twice as fast.
+    - Thorns: hitting it up close costs Sora 1 HP (never below 1 HP).
+    - Blinking: teleports away when Sora hits it.
+    - Storming: lightning strikes where Sora stands every few seconds, after a warning.
+    - Charged: while it is alive, every Heartless that hits Sora shocks him and he flinches 5 times. Thunder resistance lowers this; two accessories (or a Ramuh Belt) make Sora immune.
+    - Scorching: its hits set Sora on fire for 5 seconds, burning his MP. Dodge rolls put it out faster; fire resistance shortens it.
     """
     display_name = "Enemy Augments"
 
-class FortifiedAugment(DefaultOnToggle):
-    """
-    If on, Fortified can be given to Heartless types when enemy augments are on.
-
-    Enemies have double HP and are larger.
-    """
-    display_name = "Fortified"
-
-class MightyAugment(DefaultOnToggle):
-    """
-    If on, Mighty can be given to Heartless types when enemy augments are on.
-
-    Enemies deal double damage.
-    """
-    display_name = "Mighty"
-
-class SwiftAugment(DefaultOnToggle):
-    """
-    If on, Swift can be given to Heartless types when enemy augments are on.
-
-    Enemies move and attack twice as fast.
-    """
-    display_name = "Swift"
-
-class UnflinchingAugment(DefaultOnToggle):
-    """
-    If on, Unflinching can be given to Heartless types when enemy augments are on.
-
-    Enemies don't flinch when hit, unless the hit defeats them.
-    """
-    display_name = "Unflinching"
-
-class GhostlyAugment(DefaultOnToggle):
-    """
-    If on, Ghostly can be given to Heartless types when enemy augments are on.
-
-    Enemies are see-through, and Sora can walk through them.
-    """
-    display_name = "Ghostly"
-
-class TinyAugment(DefaultOnToggle):
-    """
-    If on, Tiny can be given to Heartless types when enemy augments are on.
-
-    Enemies are smaller.
-    """
-    display_name = "Tiny"
-
-class FrostbiteAugment(DefaultOnToggle):
-    """
-    If on, Frostbite can be given to Heartless types when enemy augments are on.
-
-    While Sora is near an enemy, he turns blue. Once he is fully blue he is frozen in ice for 3 seconds.
-    Turning blue takes 1 second. One blizzard resistance accessory makes it take 2 seconds, and two (or a Shiva Belt) make Sora immune.
-    When Sora moves away, the blue fades at the same rate.
-    """
-    display_name = "Frostbite"
-
-class VenomousAugment(DefaultOnToggle):
-    """
-    If on, Venomous can be given to Heartless types when enemy augments are on.
-
-    When an enemy hits Sora, he is poisoned and loses 1 HP every half second for 4 seconds. Poison never takes Sora below 1 HP.
-    """
-    display_name = "Venomous"
-
-class BurstingAugment(DefaultOnToggle):
-    """
-    If on, Bursting can be given to Heartless types when enemy augments are on.
-
-    When an enemy is defeated near Sora, he is poisoned and loses 1 HP every half second for 4 seconds. Poison never takes Sora below 1 HP.
-    """
-    display_name = "Bursting"
-
-class DrainingAugment(DefaultOnToggle):
-    """
-    If on, Draining can be given to Heartless types when enemy augments are on.
-
-    When an enemy hits Sora, he loses 1 MP.
-    """
-    display_name = "Draining"
-
-class LeechingAugment(DefaultOnToggle):
-    """
-    If on, Leeching can be given to Heartless types when enemy augments are on.
-
-    When an enemy hits Sora, it heals to full HP.
-    """
-    display_name = "Leeching"
-
-class SanguineAugment(DefaultOnToggle):
-    """
-    If on, Sanguine can be given to Heartless types when enemy augments are on.
-
-    When an enemy is defeated, the other enemies around are healed to full HP.
-    """
-    display_name = "Sanguine"
-
-class VengefulAugment(DefaultOnToggle):
-    """
-    If on, Vengeful can be given to Heartless types when enemy augments are on.
-
-    When an enemy is defeated, the other enemies around become Mighty or Swift.
-    """
-    display_name = "Vengeful"
-
-class ThornsAugment(DefaultOnToggle):
-    """
-    If on, Thorns can be given to Heartless types when enemy augments are on.
-
-    When Sora hits an enemy up close, he loses 1 HP. Thorns never take Sora below 1 HP.
-    """
-    display_name = "Thorns"
-
-class BlinkingAugment(DefaultOnToggle):
-    """
-    If on, Blinking can be given to Heartless types when enemy augments are on.
-
-    When Sora hits an enemy, it teleports away from him.
-    """
-    display_name = "Blinking"
-
-class StormingAugment(DefaultOnToggle):
-    """
-    If on, Storming can be given to Heartless types when enemy augments are on.
-
-    While an enemy is in the room, lightning strikes where Sora stands every few seconds, after a short warning. Thunder resistance reduces the damage.
-    """
-    display_name = "Storming"
-
-class ElectrifiedAugment(DefaultOnToggle):
-    """
-    If on, Electrified can be given to Heartless types when enemy augments are on.
-
-    When an enemy hits Sora, he is shocked and flinches 5 times. One thunder resistance accessory lowers this to 1 flinch, and two (or a Ramuh Belt) make Sora immune.
-    """
-    display_name = "Electrified"
-
-class ChargedAugment(DefaultOnToggle):
-    """
-    If on, Charged can be given to Heartless types when enemy augments are on.
-
-    When an enemy is defeated near Sora, he is shocked and flinches 5 times. One thunder resistance accessory lowers this to 1 flinch, and two (or a Ramuh Belt) make Sora immune.
-    """
-    display_name = "Charged"
-
-class ScorchingAugment(DefaultOnToggle):
-    """
-    If on, Scorching can be given to Heartless types when enemy augments are on.
-
-    When an enemy hits Sora, he catches fire for 5 seconds and his MP slowly burns away. Each dodge roll takes 1 second off the fire. One fire resistance accessory lowers this to 2 seconds, and two (or an Ifrit Belt) make Sora immune.
-    """
-    display_name = "Scorching"
-
-class UnaugmentedHeartless(Toggle):
-    """
-    If on, a Heartless type can also roll to have no augment, so some Heartless types stay normal.
-    """
-    display_name = "Unaugmented Heartless"
-
 class BossAugments(Toggle):
     """
-    If on, each boss is given one boss augment from the boss augments turned on below, which changes how the fight plays.
+    If on, each boss is given one boss augment (Enraged, Warding, Hunting or Meteor), which changes how the fight plays.
 
     A boss has the same augment every time it is fought. Both Parasite Cage fights share one augment, and so do both Sabor fights.
+
+    The boss augments:
+    - Enraged: at half HP it turns red and deals double damage.
+    - Warding: it takes no damage while shielded. A yellow ring wanders around it; standing in it for 2 seconds breaks the shield for 10 seconds.
+    - Hunting: a blue ring chases Sora. Standing in it turns him blue like Frostbite, and once fully blue he is frozen for 3 seconds.
+    - Meteor: every 2 seconds, three meteors fall near Sora, each marked by a red ring, knocking him away. Fire resistance reduces the damage.
     """
     display_name = "Boss Augments"
 
@@ -1001,38 +867,6 @@ class SuperbossAugments(DefaultOnToggle):
     If on, superbosses (Kurt Zisa, Phantom, Ice Titan, Sephiroth and Unknown) are given boss augments too when boss augments are on.
     """
     display_name = "Superboss Augments"
-
-class EnragedAugment(DefaultOnToggle):
-    """
-    If on, Enraged can be given to bosses when boss augments are on.
-
-    Once the boss is down to half HP, it turns red and deals double damage.
-    """
-    display_name = "Enraged"
-
-class WardingAugment(DefaultOnToggle):
-    """
-    If on, Warding can be given to bosses when boss augments are on.
-
-    The boss is see-through and takes no damage from Sora. A yellow ring wanders around the boss; standing in it for 2 seconds breaks the shield for 10 seconds.
-    """
-    display_name = "Warding"
-
-class HuntingAugment(DefaultOnToggle):
-    """
-    If on, Hunting can be given to bosses when boss augments are on.
-
-    A blue ring chases Sora. While he stands in it, he turns blue like with Frostbite, and once he is fully blue he is frozen in ice for 3 seconds. Blizzard resistance slows this down, like with Frostbite.
-    """
-    display_name = "Hunting"
-
-class MeteorAugment(DefaultOnToggle):
-    """
-    If on, Meteor can be given to bosses when boss augments are on.
-
-    Every 2 seconds, three meteors fall near Sora, one after another. Each one is marked by a red ring on the ground and knocks Sora away when it lands. Fire resistance reduces the damage.
-    """
-    display_name = "Meteor"
 
 @dataclass
 class KH1Options(PerGameCommonOptions):
@@ -1120,32 +954,8 @@ class KH1Options(PerGameCommonOptions):
     augment_abilities_from_pool: AugmentAbilitiesFromPool
     off_world_items: OffWorldItems
     enemy_augments: EnemyAugments
-    fortified_augment: FortifiedAugment
-    mighty_augment: MightyAugment
-    swift_augment: SwiftAugment
-    unflinching_augment: UnflinchingAugment
-    ghostly_augment: GhostlyAugment
-    tiny_augment: TinyAugment
-    frostbite_augment: FrostbiteAugment
-    venomous_augment: VenomousAugment
-    bursting_augment: BurstingAugment
-    draining_augment: DrainingAugment
-    leeching_augment: LeechingAugment
-    sanguine_augment: SanguineAugment
-    vengeful_augment: VengefulAugment
-    thorns_augment: ThornsAugment
-    blinking_augment: BlinkingAugment
-    storming_augment: StormingAugment
-    electrified_augment: ElectrifiedAugment
-    charged_augment: ChargedAugment
-    scorching_augment: ScorchingAugment
-    unaugmented_heartless: UnaugmentedHeartless
     boss_augments: BossAugments
     superboss_augments: SuperbossAugments
-    enraged_augment: EnragedAugment
-    warding_augment: WardingAugment
-    hunting_augment: HuntingAugment
-    meteor_augment: MeteorAugment
     
 
 kh1_option_groups = [
@@ -1233,34 +1043,10 @@ kh1_option_groups = [
     ]),
     OptionGroup("Enemy Augments", [
         EnemyAugments,
-        FortifiedAugment,
-        MightyAugment,
-        SwiftAugment,
-        UnflinchingAugment,
-        GhostlyAugment,
-        TinyAugment,
-        FrostbiteAugment,
-        VenomousAugment,
-        BurstingAugment,
-        DrainingAugment,
-        LeechingAugment,
-        SanguineAugment,
-        VengefulAugment,
-        ThornsAugment,
-        BlinkingAugment,
-        StormingAugment,
-        ElectrifiedAugment,
-        ChargedAugment,
-        ScorchingAugment,
-        UnaugmentedHeartless,
     ]),
     OptionGroup("Boss Augments", [
         BossAugments,
         SuperbossAugments,
-        EnragedAugment,
-        WardingAugment,
-        HuntingAugment,
-        MeteorAugment,
     ]),
     OptionGroup("Misc", [
         StartingWorlds,

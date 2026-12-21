@@ -65,6 +65,11 @@ VANILLA_WEAPON_STATS = group_rows_by_character(weapon_stats)
 ENEMY_AUGMENT_HEARTLESS = {row["heartless"]: int(row["character_id"]) for row in enemy_augment_heartless}
 ENEMY_AUGMENT_BOSSES = {row["boss"]: int(row["character_id"]) for row in enemy_augment_bosses}
 ENEMY_AUGMENT_SUPERBOSSES = [row["boss"] for row in enemy_augment_bosses if row["superboss"] == "true"]
+ENEMY_AUGMENT_NAMES = [
+    "fortified", "mighty", "swift", "ghostly", "tiny", "frostbite", "venomous", "bursting", "draining",
+    "leeching", "sanguine", "vengeful", "thorns", "blinking", "storming", "charged", "scorching",
+]
+BOSS_AUGMENT_NAMES = ["enraged", "warding", "hunting", "meteor"]
 WEAPON_ITEM_HELP_START = {"Sora": 80, "Donald": 102, "Goofy": 118}
 WEAPON_STAT_NAMES = ["STR", "CRR", "CRB", "REC", "MP"]
 
