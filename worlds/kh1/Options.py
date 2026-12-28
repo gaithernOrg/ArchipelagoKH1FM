@@ -822,9 +822,10 @@ class OffWorldItems(Choice):
 
 class EnemyAugments(Toggle):
     """
-    If on, each Heartless type is given one augment, which changes how it fights.
+    If on, each Heartless has a 1 in 20 chance to be a champion, with an augment that changes how it fights.
 
-    The augment only shows up on champions: in every wave of Heartless, one is picked as the champion, always from the type with the fewest Heartless in that wave. A champion that is alone in its wave never gets Sanguine or Bursting, which need other Heartless around: it gets another augment from the seed instead. It has its type's augment, 300 more HP plus twice its normal HP, deals double damage, never flinches, can't be stopped, and takes Gravity like a boss. The rest of the wave is normal.
+    Which Heartless are champions and which augments they get are decided by the seed and where each Heartless is placed, so everyone playing the same seed meets the same champions. A champion that is alone in its wave never gets Sanguine or Bursting, which need other Heartless around.
+    A champion has 300 more HP plus twice its normal HP, deals double damage, never flinches, can't be stopped, and takes Gravity like a boss. No single hit can take more than a fifth of its max HP. The rest of the wave is normal.
     Bosses and rare Heartless are never champions.
 
     The augments:
@@ -836,7 +837,6 @@ class EnemyAugments(Toggle):
     - Frostbite: while Sora is near it, he turns blue, and once fully blue he is frozen for 3 seconds. Blizzard resistance slows this down; two accessories (or a Shiva Belt) make Sora immune.
     - Venomous: its hits poison Sora (1 HP every half second for 4 seconds, never below 1 HP).
     - Bursting: while it is alive, every other Heartless defeated poisons Sora.
-    - Draining: its hits take 1 MP.
     - Leeching: its hits heal it to full HP.
     - Sanguine: a red ring around it; other Heartless inside the ring heal a fifth of their max HP every second.
     - Vengeful: once it is the last Heartless left alive, it turns red, hits twice as hard and moves twice as fast.

@@ -20,7 +20,7 @@ from .Data import VANILLA_WEAPON_STATS, WEAPON_STAT_NAMES
 from .Data import DOOR_KEY_LOCATIONS, ITEMS_NOT_NEEDED_BY_LOGIC_DIFFICULTY
 from .Data import ENEMY_AUGMENT_HEARTLESS
 from .Data import ENEMY_AUGMENT_BOSSES, ENEMY_AUGMENT_SUPERBOSSES
-from .Data import ENEMY_AUGMENT_NAMES, BOSS_AUGMENT_NAMES
+from .Data import BOSS_AUGMENT_NAMES
 
 
 class KH1Web(WebWorld):
@@ -653,31 +653,26 @@ class KH1World(World):
                     self.spell_effectiveness[i] = max(int(effectiveness * cost / vanilla_cost + 0.5), 1)
         return self.spell_effectiveness
 
-    def get_enemy_augments(self) -> dict[str, str]:
+    def get_enemy_augments(self) -> dict:
         if self.enemy_augments is None:
             self.enemy_augments = {}
             if self.options.enemy_augments:
-                self.roll_enemy_augments(self.enemy_augments)
+                self.enemy_augments["wave_seed"] = self.random.getrandbits(31)
+                self.enemy_augments["champion_species"] = list(ENEMY_AUGMENT_HEARTLESS.values())
             if self.options.boss_augments:
-                self.roll_boss_augments(self.enemy_augments)
+                boss_augments = {}
+                self.roll_boss_augments(boss_augments)
+                self.enemy_augments["bosses"] = boss_augments
         return self.enemy_augments
 
     def write_spoiler(self, spoiler_handle) -> None:
         enemy_augments = self.get_enemy_augments()
-        if self.options.enemy_augments:
-            spoiler_handle.write(f"\n\nEnemy Augments ({self.player_name}):\n")
-            for heartless, character_id in ENEMY_AUGMENT_HEARTLESS.items():
-                augment = enemy_augments.get(str(character_id), "none")
-                spoiler_handle.write(f"{heartless}: {augment.capitalize()}\n")
         if self.options.boss_augments:
+            boss_augments = enemy_augments["bosses"]
             spoiler_handle.write(f"\n\nBoss Augments ({self.player_name}):\n")
             for boss, character_id in ENEMY_AUGMENT_BOSSES.items():
-                augment = enemy_augments.get(str(character_id), "none")
+                augment = boss_augments.get(str(character_id), "none")
                 spoiler_handle.write(f"{boss}: {augment.capitalize()}\n")
-
-    def roll_enemy_augments(self, enemy_augments: dict[str, str]) -> None:
-        for character_id in ENEMY_AUGMENT_HEARTLESS.values():
-            enemy_augments[str(character_id)] = self.random.choice(ENEMY_AUGMENT_NAMES)
 
     def roll_boss_augments(self, enemy_augments: dict[str, str]) -> None:
         for boss, character_id in ENEMY_AUGMENT_BOSSES.items():
