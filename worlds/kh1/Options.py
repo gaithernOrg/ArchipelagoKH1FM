@@ -546,7 +546,7 @@ class EnemyScaling(Toggle):
 
     The stars on the world map show each world's new battle level, with one star for every two levels.
 
-    Logic no longer expects you to have a number of other worlds before fighting somewhere.
+    Logic no longer expects you to have a number of other worlds before fighting somewhere, except for final Ansem.
 
     The final Ansem fights, rare Heartless and mushrooms are not changed.
     """

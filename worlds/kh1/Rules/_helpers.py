@@ -40,13 +40,13 @@ def _x_worlds_clauses() -> list[Rule]:
     return clauses
 
 
-def has_x_worlds_for_levels_rule(num_of_worlds: int) -> Rule:
+def has_x_worlds_even_when_scaling_rule(num_of_worlds: int) -> Rule:
     at_least = AtLeast(num_of_worlds * 2, *_x_worlds_clauses())
     return by_difficulty(beginner=at_least, minimal=True)
 
 
 def has_x_worlds_rule(num_of_worlds: int) -> Rule:
-    return has_x_worlds_for_levels_rule(num_of_worlds) | ENEMY_SCALING_ON
+    return has_x_worlds_even_when_scaling_rule(num_of_worlds) | ENEMY_SCALING_ON
 
 
 def has_x_worlds_rule_pinned_to_beginner(num_of_worlds: int) -> Rule:
