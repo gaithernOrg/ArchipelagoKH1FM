@@ -1,6 +1,6 @@
 from rule_builder.options import OptionFilter
 
-from ..Options import EndoftheWorldUnlock, EvidenceBundle, FinalRestDoorKey
+from ..Options import EndoftheWorldUnlock, EnemyScaling, EvidenceBundle, FinalRestDoorKey
 from ..Options import HalloweenTownKeyItemBundle, KeybladesUnlockChests
 from ..Options import LogicDifficulty, RaftFinish, SlidesBundle, StackingWorldItems
 
@@ -19,6 +19,7 @@ SLIDES_BUNDLE_ON = OptionFilter(SlidesBundle, True, "eq")
 SLIDES_BUNDLE_OFF = OptionFilter(SlidesBundle, False, "eq")
 EVIDENCE_BUNDLE_ON = OptionFilter(EvidenceBundle, True, "eq")
 EVIDENCE_BUNDLE_OFF = OptionFilter(EvidenceBundle, False, "eq")
+ENEMY_SCALING_ON = OptionFilter(EnemyScaling, True, "eq")
 RAFT_FINISH_ON = OptionFilter(RaftFinish, True, "eq")
 
 FINAL_REST_DOOR_LUCKY_EMBLEMS = OptionFilter(FinalRestDoorKey, "lucky_emblems", "eq")

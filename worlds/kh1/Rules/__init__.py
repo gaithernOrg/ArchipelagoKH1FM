@@ -10,7 +10,7 @@ from . import halloween_town, hollow_bastion, hundred_acre_wood, monstro
 from . import neverland, olympus_coliseum, traverse_town, wonderland
 from ..Data import CHEST_KEYBLADES
 from ._helpers import BASIC_TOOLS, DEFENSIVE_TOOLS, EOTW_ACCESS, X_WORLDS_3, X_WORLDS_4, X_WORLDS_6
-from ._helpers import X_WORLDS_8, by_difficulty, has_final_rest_door_rule, has_x_worlds_rule
+from ._helpers import X_WORLDS_8, by_difficulty, has_final_rest_door_rule, has_x_worlds_for_levels_rule
 from ._option_filters import KEYBLADES_UNLOCK_CHESTS_OFF, RAFT_FINISH_ON
 
 
@@ -45,7 +45,7 @@ def build_level_rules(kh1world) -> dict[str, Rule]:
         worlds_required = min((level - 1) // 10 * 2, 8)
         location_name = f"Level {level:03}"
         if location_name in level_locations:
-            location_rules[location_name] = has_x_worlds_rule(worlds_required)
+            location_rules[location_name] = has_x_worlds_for_levels_rule(worlds_required)
     return location_rules
 
 

@@ -11,6 +11,7 @@ from copy import deepcopy
 
 from .Locations import location_table
 from .Items import item_table
+from .EnemyScaling import get_world_levels
 from .Data import CHAR_TO_KH, ITEMHELP, MP_COST_LABELS, SPELL_LEVELS_BY_SPELL, SYSMSG, WORD
 from .Data import WEAPON_ITEM_HELP_START
 from worlds.Files import APPlayerContainer
@@ -41,11 +42,13 @@ def generate_json(world, output_directory):
     progression_locations = get_progression_locations(world)
     settings = get_settings(world)
     weapon_stats = world.get_weapon_stats()
+    world_levels = get_world_levels(world.get_battle_levels())
 
     files = {
         "item_location_map.json":     json.dumps(item_location_map),
         "location_spheres.json":      json.dumps(location_spheres),
         "progression_locations.json": json.dumps(progression_locations),
+        "world_levels.json":          json.dumps(world_levels),
         "weapon_stats.json":          json.dumps(weapon_stats),
         "settings.json":              json.dumps(settings),
         "ap_costs.json":              json.dumps(world.get_ap_costs()),
@@ -128,6 +131,10 @@ assets:
   method: copy
   source:
     - name: progression_locations.json
+- name: scripts/io_packages/json/world_levels.json
+  method: copy
+  source:
+    - name: world_levels.json
 - name: scripts/io_packages/json/weapon_stats.json
   method: copy
   source:
