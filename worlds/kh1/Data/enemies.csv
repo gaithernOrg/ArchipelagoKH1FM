@@ -1,0 +1,73 @@
+enemy,character_id,model,motions,flies,boss,can_be_a_replacement
+Air Pirate,320,xa_ex_2210,xa_ex_2210,1,0,1
+Air Soldier,315,xa_ex_2160,xa_ex_2160,1,0,1
+Angel Star,331,xa_ex_2330,xa_ex_2330,1,0,1
+Aquatank,323,xa_ex_2240,xa_ex_2240,1,0,1
+Bandit,308,xa_ex_2090,xa_ex_2090,0,0,1
+Bitsniper,336,xa_ew_2010,xa_ew_2010,1,0,1
+Blue Rhapsody,311,xa_ex_2120,xa_ex_2120,1,0,1
+Bouncywild,303,xa_ex_2040,xa_ex_2040,0,0,1
+Darkball,327,xa_ex_2280,xa_ex_2280,1,0,1
+Darkball (Halloween Town),327,xa_ex_2281,xa_ex_2280,1,0,1
+Defender,332,xa_ex_2340,xa_ex_2340,0,0,1
+Fat Bandit,305,xa_ex_2060,xa_ex_2060,0,0,1
+Gargoyle,321,xa_ex_2220,xa_ex_2220,1,0,1
+Gargoyle (Halloween Town),321,xa_ex_2221,xa_ex_2220,1,0,1
+Green Requiem,313,xa_ex_2140,xa_ex_2140,1,0,1
+Invisible,328,xa_ex_2290,xa_ex_2290,1,0,1
+Large Body,304,xa_ex_2050,xa_ex_2050,0,0,1
+Pirate,309,xa_ex_2100,xa_ex_2100,0,0,1
+Powerwild,302,xa_ex_2030,xa_ex_2030,0,0,1
+Red Nocturne,310,xa_ex_2110,xa_ex_2110,1,0,1
+Screwdiver,324,xa_ex_2250,xa_ex_2250,1,0,1
+Sea Neon,306,xa_ex_2070,xa_ex_2070,1,0,1
+Search Ghost,322,xa_ex_2230,xa_ex_2230,1,0,1
+Search Ghost (Halloween Town),322,xa_ex_2231,xa_ex_2230,1,0,1
+Shadow,301,xa_ex_2020,xa_ex_2020,0,0,1
+Shadow (Halloween Town),301,xa_ex_2021,xa_ex_2020,0,0,1
+Sheltering Zone,307,xa_ex_2080,xa_ex_2080,1,0,1
+Soldier,300,xa_ex_2010,xa_ex_2010,0,0,1
+Wight Knight,319,xa_ex_2200,xa_ex_2200,0,0,1
+Wight Knight (Halloween Town),319,xa_ex_2201,xa_ex_2200,0,0,1
+Wizard,314,xa_ex_2150,xa_ex_2150,1,0,1
+Wizard (Halloween Town),314,xa_ex_2151,xa_ex_2150,1,0,1
+Wyvern,330,xa_ex_2320,xa_ex_2320,1,0,1
+Yellow Opera,312,xa_ex_2130,xa_ex_2130,1,0,1
+Ansem,536,xa_ex_1630,xa_ex_1630,1,1,1
+Ansem-Riku,532,xa_ex_1580,xa_ex_1580,0,1,1
+Anti-Sora,410,xa_pp_3030,xa_pp_3030,0,1,1
+Behemoth,329,xa_ex_2310,xa_ex_2310,0,1,1
+Captain Hook,512,xa_pp_3000,xa_pp_3000,0,1,1
+Cave of Wonders Guardian,515,xa_al_3060,xa_al_3060,0,1,0
+Cerberus,505,xa_he_3020,xa_he_3020,0,1,1
+Chernabog,514,xa_pc_3020,xa_pc_3020,0,1,0
+Clayton,500,xa_tz_3010,xa_tz_3010,0,1,1
+Cloud,519,xa_ex_1150,xa_ex_1150,0,1,1
+Darkside,400,xa_di_3000,xa_di_3000,0,1,1
+Dragon Maleficent,513,xa_pc_3000,xa_pc_3000,0,1,1
+Genie Jafar,502,xa_al_3020,xa_al_3020,1,1,1
+Giant Ursula,507,xa_lm_3000,xa_lm_3000,1,1,0
+Guard Armor,401,xa_tw_3000,xa_tw_3000,0,1,1
+Hades,516,xa_he_1010,xa_he_1010,1,1,1
+Hercules,520,xa_ex_4010,xa_ex_4010,0,1,0
+Ice Titan,504,xa_he_3010,xa_he_3010,0,1,0
+Jafar,501,xa_al_3010,xa_al_3010,1,1,1
+Kurt Zisa,411,xa_al_3050,xa_al_3050,0,1,1
+Leon,517,xa_ex_1030,xa_ex_1030,0,1,1
+Maleficent,529,xa_ex_1090,xa_ex_1090,1,1,0
+Oogie Boogie,511,xa_nm_3000,xa_nm_3000,0,1,0
+Oogie's Manor,527,xa_nm_3010,xa_nm_3010,0,1,0
+Opposite Armor,402,xa_tw_3010,xa_tw_3010,1,1,1
+Parasite Cage,408,xa_pi_3000,xa_pi_3000,0,1,0
+Phantom,409,xa_pp_3010,xa_pp_3010,1,1,0
+Pot Centipede,407,xa_al_3030,xa_al_3030,0,1,0
+Riku,531,xa_ex_1160,xa_ex_1160,0,1,1
+Rock Titan,503,xa_he_3000,xa_he_3000,0,1,1
+Sabor,506,xa_tz_3000,xa_tz_3000,0,1,1
+Sephiroth,538,xa_ex_3000,xa_ex_3000,0,1,1
+Stealth Sneak,405,xa_tz_3020,xa_tz_3020,0,1,1
+Trickmaster,404,xa_aw_3000,xa_aw_3000,0,1,1
+Unknown,539,xa_ex_3010,xa_ex_3010,0,1,1
+Ursula,521,xa_lm_1050,xa_lm_1050,1,1,0
+World of Chaos,413,xa_ew_3020,xa_ew_3020,1,1,0
+Yuffie,518,xa_ex_1040,xa_ex_1040,0,1,1

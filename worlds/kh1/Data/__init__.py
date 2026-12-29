@@ -39,7 +39,7 @@ ability_ap_costs = load_rows("ability_ap_costs.csv", "utf-8")
 spells = load_rows("spells.csv")
 level_up_stats = load_rows("level_up_stats.csv")
 party_level_ups = load_rows("party_level_ups.csv")
-
+enemies = load_rows("enemies.csv")
 char_to_kh = load_rows("char_to_kh.csv", "utf-8")
 item_help = load_rows("item_help.csv", "utf-8")
 words = load_rows("words.csv", "utf-8")
