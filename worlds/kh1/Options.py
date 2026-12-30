@@ -556,6 +556,23 @@ class RandomizeBosses(Toggle):
     """
     display_name = "Randomize Bosses"
 
+class EnemyScaling(Toggle):
+    """
+    If on, every world, Olympus Coliseum cup and super boss gets a new battle level, which stays the same for the
+    whole seed. The game's normal battle levels are handed out from lowest to highest, in the order places open up in
+    the seed's logic. Places that open up at the same time are put in a random order.
+
+    Enemies get stronger or weaker, and give more or less EXP, depending on how far their world's new level is from its
+    normal one.
+
+    The stars on the world map show each world's new battle level, with one star for every two levels.
+
+    Logic no longer expects you to have a number of other worlds before fighting somewhere, except for final Ansem.
+
+    The final Ansem fights, rare Heartless and mushrooms are not changed.
+    """
+    display_name = "Enemy Scaling"
+
 class FourByThree(Toggle):
     """
     If on, changes the aspect ratio to 4 by 3.
@@ -896,6 +913,7 @@ class KH1Options(PerGameCommonOptions):
     one_hp: OneHP
     randomize_enemies: RandomizeEnemies
     randomize_bosses: RandomizeBosses
+    enemy_scaling: EnemyScaling
     four_by_three: FourByThree
     auto_attack: AutoAttack
     beep_hack: BeepHack
@@ -1000,6 +1018,7 @@ kh1_option_groups = [
     OptionGroup("Enemies", [
         RandomizeEnemies,
         RandomizeBosses,
+        EnemyScaling,
     ]),
     OptionGroup("Toggles", [
         EXPZeroInPool,

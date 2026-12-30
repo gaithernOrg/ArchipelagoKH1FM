@@ -11,7 +11,8 @@ from .Options import KH1Options, kh1_option_groups
 from .Regions import connect_entrances, create_regions
 from .Rules import set_rules
 from .EnemyRandomizer import draw_bosses, draw_heartless, get_fight_name
-from .GenerateJSON import generate_json
+from .EnemyScaling import get_battle_levels
+from .GenerateJSON import generate_json, get_location_spheres
 from . import Data
 from .Data import CHAR_TO_KH, CHEST_KEYBLADES, POSSIBLE_SPELL_COSTS
 from .Data import VANILLA_SPELL_COSTS, VANILLA_SPELL_EFFECTIVENESS, VANILLA_SPELL_LEVEL_COSTS
@@ -58,6 +59,7 @@ class KH1World(World):
 
     def __init__(self, multiworld, player):
         super().__init__(multiworld, player)
+        self.battle_levels = None
         self.level_check_locations = None
         self.starting_accessory_locations = None
         self.starting_accessories = None
@@ -126,7 +128,7 @@ class KH1World(World):
         if self.multiworld.players > 1:
             self.place_items_not_allowed_off_world()
 
-    def write_spoiler(self, spoiler_handle) -> None:
+    def write_drawn_enemies(self, spoiler_handle) -> None:
         if self.drawn_bosses:
             spoiler_handle.write(f"\nBosses ({self.player_name}):\n")
             for place, new_boss in self.drawn_bosses.items():
@@ -136,6 +138,23 @@ class KH1World(World):
             for room_name, enemies_in_room in self.drawn_heartless.items():
                 for old_enemy, new_enemy in enemies_in_room.items():
                     spoiler_handle.write(f"{room_name}: {old_enemy} -> {new_enemy}\n")
+
+    def get_battle_levels(self) -> dict[str, int]:
+        if self.battle_levels is None:
+            self.battle_levels = get_battle_levels(self, get_location_spheres(self))
+        return self.battle_levels
+
+    def write_battle_levels(self, spoiler_handle) -> None:
+        battle_levels = self.get_battle_levels()
+        if not battle_levels:
+            return
+        spoiler_handle.write(f"\nBattle levels ({self.player_name}):\n")
+        for place_name, level in battle_levels.items():
+            spoiler_handle.write(f"{place_name}: {level}\n")
+
+    def write_spoiler(self, spoiler_handle) -> None:
+        self.write_battle_levels(spoiler_handle)
+        self.write_drawn_enemies(spoiler_handle)
 
     def generate_output(self, output_directory: str):
         generate_json(self, output_directory)
@@ -768,6 +787,7 @@ class KH1World(World):
             "goofy_weapon_stats": str(self.options.goofy_weapon_stats.current_key),
             "halloween_town_key_item_bundle": bool(self.options.halloween_town_key_item_bundle),
             "slides_bundle": bool(self.options.slides_bundle),
+            "enemy_scaling": bool(self.options.enemy_scaling),
             "evidence_bundle": bool(self.options.evidence_bundle),
             "skip_hundred_acre_wood_minigames": bool(self.options.skip_hundred_acre_wood_minigames),
             "individual_spell_level_costs": bool(self.options.individual_spell_level_costs),
