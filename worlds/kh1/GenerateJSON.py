@@ -11,6 +11,7 @@ from copy import deepcopy
 
 from .Locations import location_table
 from .Items import item_table
+from .EnemyRandomizer import get_boss_swaps, get_enemy_swaps
 from .Data import CHAR_TO_KH, ITEMHELP, MP_COST_LABELS, SPELL_LEVELS_BY_SPELL, SYSMSG, WORD
 from .Data import WEAPON_ITEM_HELP_START
 from worlds.Files import APPlayerContainer
@@ -53,6 +54,8 @@ def generate_json(world, output_directory):
         "spell_effectiveness.json":   json.dumps(world.get_spell_effectiveness()),
         "sora_level_ups.json":        json.dumps(world.get_sora_level_ups()),
         "party_level_ups.json":       json.dumps(world.get_party_level_ups()),
+        "enemy_swaps.json":           json.dumps(get_enemy_swaps(world.drawn_heartless)),
+        "boss_swaps.json":            json.dumps(get_boss_swaps(world.drawn_bosses)),
         "items.json":                 json.dumps(get_items()),
         "locations.json":             json.dumps(get_locations()),
         "mod.yml":                    get_mod_yml(settings),
@@ -156,6 +159,14 @@ assets:
   method: copy
   source:
     - name: party_level_ups.json
+- name: scripts/io_packages/json/enemy_swaps.json
+  method: copy
+  source:
+    - name: enemy_swaps.json
+- name: scripts/io_packages/json/boss_swaps.json
+  method: copy
+  source:
+    - name: boss_swaps.json
 - name: scripts/io_packages/json/items.json
   method: copy
   source:

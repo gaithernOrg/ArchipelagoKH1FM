@@ -9,6 +9,17 @@ class SpellLevel(NamedTuple):
     sysmsg_index: int
 
 
+class Enemy(NamedTuple):
+    model: str
+    motions: str
+    flies: bool
+    is_boss: bool
+    can_be_a_replacement: bool
+    version: str
+    restrictions: List[str]
+    places: List[str]
+
+
 def load_rows(file_name: str, encoding: Optional[str] = None) -> List[Dict[str, str]]:
     with files(__name__).joinpath(file_name).open(encoding=encoding) as file:
         return list(csv.DictReader(file))
@@ -27,6 +38,28 @@ def group_rows_by_character(rows: List[Dict[str, str]]) -> Dict[str, List[Dict[s
     for row in rows:
         rows_by_character.setdefault(row["character"], []).append(row)
     return rows_by_character
+
+
+def split_names(text: str) -> List[str]:
+    if text == "":
+        return []
+    return text.split(";")
+
+
+def read_enemies(rows: List[Dict[str, str]]) -> Dict[str, Enemy]:
+    enemies_by_name: Dict[str, Enemy] = {}
+    for row in rows:
+        enemies_by_name[row["enemy"]] = Enemy(
+            model=row["model"],
+            motions=row["motions"],
+            flies=row["flies"] == "1",
+            is_boss=row["boss"] == "1",
+            can_be_a_replacement=row["can_be_a_replacement"] == "1",
+            version=row["version"],
+            restrictions=split_names(row["restrictions"]),
+            places=split_names(row["places"]),
+        )
+    return enemies_by_name
 
 
 items = load_rows("items.csv")
@@ -57,6 +90,8 @@ SPELL_LEVELS_BY_SPELL = group_spell_levels_by_spell(spells)
 VANILLA_SPELL_LEVEL_COSTS = [int(row["vanilla_cost"]) for row in spells]
 VANILLA_SPELL_COSTS = [30, 30, 100, 100, 100, 200, 200]
 VANILLA_SPELL_EFFECTIVENESS = [int(row["vanilla_effectiveness"]) for row in spells]
+ENEMIES = read_enemies(enemies)
+
 VANILLA_LEVEL_UP_STATS = {int(row["level"]): row["item"] for row in level_up_stats}
 VANILLA_PARTY_LEVEL_UPS = group_rows_by_character(party_level_ups)
 VANILLA_WEAPON_STATS = group_rows_by_character(weapon_stats)

@@ -10,6 +10,7 @@ from .Locations import get_locations_by_group, location_name_groups, location_ta
 from .Options import KH1Options, kh1_option_groups
 from .Regions import connect_entrances, create_regions
 from .Rules import set_rules
+from .EnemyRandomizer import draw_bosses, draw_heartless, get_fight_name
 from .GenerateJSON import generate_json
 from . import Data
 from .Data import CHAR_TO_KH, CHEST_KEYBLADES, POSSIBLE_SPELL_COSTS
@@ -68,6 +69,8 @@ class KH1World(World):
         self.sora_level_ups = None
         self.party_level_ups = None
         self.weapon_stats = None
+        self.drawn_heartless = {}
+        self.drawn_bosses = {}
 
     def generate_early(self):
         self.sort_lucky_emblem_counts()
@@ -75,6 +78,7 @@ class KH1World(World):
         self.force_bundles_for_stacking_world_items()
         self.force_puppy_value_for_vanilla_puppies()
         self.exclude_content()
+        self.randomize_enemies()
 
     def create_regions(self):
         create_regions(self)
@@ -121,6 +125,17 @@ class KH1World(World):
             self.fill_level_checks_with_stats_and_abilities()
         if self.multiworld.players > 1:
             self.place_items_not_allowed_off_world()
+
+    def write_spoiler(self, spoiler_handle) -> None:
+        if self.drawn_bosses:
+            spoiler_handle.write(f"\nBosses ({self.player_name}):\n")
+            for place, new_boss in self.drawn_bosses.items():
+                spoiler_handle.write(f"{get_fight_name(place)}: {new_boss}\n")
+        if self.drawn_heartless:
+            spoiler_handle.write(f"\nEnemies ({self.player_name}):\n")
+            for room_name, enemies_in_room in self.drawn_heartless.items():
+                for old_enemy, new_enemy in enemies_in_room.items():
+                    spoiler_handle.write(f"{room_name}: {old_enemy} -> {new_enemy}\n")
 
     def generate_output(self, output_directory: str):
         generate_json(self, output_directory)
@@ -209,6 +224,12 @@ class KH1World(World):
             self.exclude_location_group("100 Acre Wood")
         if self.options.exclude_atlantica:
             self.exclude_location_group("Atlantica")
+
+    def randomize_enemies(self) -> None:
+        if self.options.randomize_enemies:
+            self.drawn_heartless = draw_heartless(self.random)
+        if self.options.randomize_bosses:
+            self.drawn_bosses = draw_bosses(self.random)
 
     def exclude_location_group(self, group: str) -> None:
         self.options.exclude_locations.value.update(location_name_groups[group])
@@ -769,6 +790,8 @@ class KH1World(World):
             "orichalcum_in_pool": int(self.options.orichalcum_in_pool.value),
             "orichalcum_price": int(self.options.orichalcum_price.value),
             "puppy_value": int(self.options.puppy_value.value),
+            "randomize_bosses": bool(self.options.randomize_bosses),
+            "randomize_enemies": bool(self.options.randomize_enemies),
             "randomize_ap_costs": str(self.options.randomize_ap_costs.current_key),
             "randomize_emblem_pieces": bool(self.options.randomize_emblem_pieces),
             "randomize_party_member_starting_accessories": bool(self.options.randomize_party_member_starting_accessories),

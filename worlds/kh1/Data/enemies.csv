@@ -1,73 +1,89 @@
-enemy,character_id,model,motions,flies,boss,can_be_a_replacement
-Air Pirate,320,xa_ex_2210,xa_ex_2210,1,0,1
-Air Soldier,315,xa_ex_2160,xa_ex_2160,1,0,1
-Angel Star,331,xa_ex_2330,xa_ex_2330,1,0,1
-Aquatank,323,xa_ex_2240,xa_ex_2240,1,0,1
-Bandit,308,xa_ex_2090,xa_ex_2090,0,0,1
-Bitsniper,336,xa_ew_2010,xa_ew_2010,1,0,1
-Blue Rhapsody,311,xa_ex_2120,xa_ex_2120,1,0,1
-Bouncywild,303,xa_ex_2040,xa_ex_2040,0,0,1
-Darkball,327,xa_ex_2280,xa_ex_2280,1,0,1
-Darkball (Halloween Town),327,xa_ex_2281,xa_ex_2280,1,0,1
-Defender,332,xa_ex_2340,xa_ex_2340,0,0,1
-Fat Bandit,305,xa_ex_2060,xa_ex_2060,0,0,1
-Gargoyle,321,xa_ex_2220,xa_ex_2220,1,0,1
-Gargoyle (Halloween Town),321,xa_ex_2221,xa_ex_2220,1,0,1
-Green Requiem,313,xa_ex_2140,xa_ex_2140,1,0,1
-Invisible,328,xa_ex_2290,xa_ex_2290,1,0,1
-Large Body,304,xa_ex_2050,xa_ex_2050,0,0,1
-Pirate,309,xa_ex_2100,xa_ex_2100,0,0,1
-Powerwild,302,xa_ex_2030,xa_ex_2030,0,0,1
-Red Nocturne,310,xa_ex_2110,xa_ex_2110,1,0,1
-Screwdiver,324,xa_ex_2250,xa_ex_2250,1,0,1
-Sea Neon,306,xa_ex_2070,xa_ex_2070,1,0,1
-Search Ghost,322,xa_ex_2230,xa_ex_2230,1,0,1
-Search Ghost (Halloween Town),322,xa_ex_2231,xa_ex_2230,1,0,1
-Shadow,301,xa_ex_2020,xa_ex_2020,0,0,1
-Shadow (Halloween Town),301,xa_ex_2021,xa_ex_2020,0,0,1
-Sheltering Zone,307,xa_ex_2080,xa_ex_2080,1,0,1
-Soldier,300,xa_ex_2010,xa_ex_2010,0,0,1
-Wight Knight,319,xa_ex_2200,xa_ex_2200,0,0,1
-Wight Knight (Halloween Town),319,xa_ex_2201,xa_ex_2200,0,0,1
-Wizard,314,xa_ex_2150,xa_ex_2150,1,0,1
-Wizard (Halloween Town),314,xa_ex_2151,xa_ex_2150,1,0,1
-Wyvern,330,xa_ex_2320,xa_ex_2320,1,0,1
-Yellow Opera,312,xa_ex_2130,xa_ex_2130,1,0,1
-Ansem,536,xa_ex_1630,xa_ex_1630,1,1,1
-Ansem-Riku,532,xa_ex_1580,xa_ex_1580,0,1,1
-Anti-Sora,410,xa_pp_3030,xa_pp_3030,0,1,1
-Behemoth,329,xa_ex_2310,xa_ex_2310,0,1,1
-Captain Hook,512,xa_pp_3000,xa_pp_3000,0,1,1
-Cave of Wonders Guardian,515,xa_al_3060,xa_al_3060,0,1,0
-Cerberus,505,xa_he_3020,xa_he_3020,0,1,1
-Chernabog,514,xa_pc_3020,xa_pc_3020,0,1,0
-Clayton,500,xa_tz_3010,xa_tz_3010,0,1,1
-Cloud,519,xa_ex_1150,xa_ex_1150,0,1,1
-Darkside,400,xa_di_3000,xa_di_3000,0,1,1
-Dragon Maleficent,513,xa_pc_3000,xa_pc_3000,0,1,1
-Genie Jafar,502,xa_al_3020,xa_al_3020,1,1,1
-Giant Ursula,507,xa_lm_3000,xa_lm_3000,1,1,0
-Guard Armor,401,xa_tw_3000,xa_tw_3000,0,1,1
-Hades,516,xa_he_1010,xa_he_1010,1,1,1
-Hercules,520,xa_ex_4010,xa_ex_4010,0,1,0
-Ice Titan,504,xa_he_3010,xa_he_3010,0,1,0
-Jafar,501,xa_al_3010,xa_al_3010,1,1,1
-Kurt Zisa,411,xa_al_3050,xa_al_3050,0,1,1
-Leon,517,xa_ex_1030,xa_ex_1030,0,1,1
-Maleficent,529,xa_ex_1090,xa_ex_1090,1,1,0
-Oogie Boogie,511,xa_nm_3000,xa_nm_3000,0,1,0
-Oogie's Manor,527,xa_nm_3010,xa_nm_3010,0,1,0
-Opposite Armor,402,xa_tw_3010,xa_tw_3010,1,1,1
-Parasite Cage,408,xa_pi_3000,xa_pi_3000,0,1,0
-Phantom,409,xa_pp_3010,xa_pp_3010,1,1,0
-Pot Centipede,407,xa_al_3030,xa_al_3030,0,1,0
-Riku,531,xa_ex_1160,xa_ex_1160,0,1,1
-Rock Titan,503,xa_he_3000,xa_he_3000,0,1,1
-Sabor,506,xa_tz_3000,xa_tz_3000,0,1,1
-Sephiroth,538,xa_ex_3000,xa_ex_3000,0,1,1
-Stealth Sneak,405,xa_tz_3020,xa_tz_3020,0,1,1
-Trickmaster,404,xa_aw_3000,xa_aw_3000,0,1,1
-Unknown,539,xa_ex_3010,xa_ex_3010,0,1,1
-Ursula,521,xa_lm_1050,xa_lm_1050,1,1,0
-World of Chaos,413,xa_ew_3020,xa_ew_3020,1,1,0
-Yuffie,518,xa_ex_1040,xa_ex_1040,0,1,1
+enemy,character_id,model,motions,version,flies,boss,can_be_a_replacement,restrictions,places
+Air Pirate,320,xa_ex_2210,xa_ex_2210,,1,0,1,only fliers,he03;he04;he06;he07;pi03;pi04;pi05;pi07;pi11;pp09;pp10
+Air Soldier,315,xa_ex_2160,xa_ex_2160,,1,0,1,only fliers,al02;al03;al04;al06;al07;al09;al10;al17;aw01;aw02;aw04;aw05;aw07;aw08;aw09;aw10;ew19;he03;he04;he06;he07;pc02;pc03;pc04;pc05;pc07;pc10;pi03;pi04;pi05;pi07;pi11;tw03;tw18;tw25
+Angel Star,331,xa_ex_2330,xa_ex_2330,,1,0,1,only fliers,ew07;ew09;ew12;ew15;ew29;he03;he06;he07
+Aquatank,323,xa_ex_2240,xa_ex_2240,,1,0,1,only fliers,ew22;lm01;lm03;lm04;lm05;lm15
+Bandit,308,xa_ex_2090,xa_ex_2090,,0,0,1,,al02;al03;al04;al05;al06;al07;al09;al11;al12;al17;ew21;he03;he04;he06;he07;pi03;pi04;pi05;pi06;pi07;pi08
+Battleship,326,xa_ex_2270,xa_ex_2270,,1,0,0,only fliers,he03;he06;he07;pp09;pp10
+Bitsniper,336,xa_ew_2010,xa_ew_2010,,1,0,1,only fliers,ew34
+Blue Rhapsody,311,xa_ex_2120,xa_ex_2120,,1,0,1,only fliers,aw01;aw02;aw04;aw05;aw07;aw08;aw10;ew18;he03;he07;pc05;pc11;pi06;pi07;pi08;pi10;pi11;tw02;tw03;tw05;tw06;tw08;tw25
+Bouncywild,303,xa_ex_2040,xa_ex_2040,,0,0,1,,ew20;pi03;pi05;tz01;tz03;tz12;tz13
+Darkball,327,xa_ex_2280,xa_ex_2280,,1,0,1,only fliers,al03;al04;al05;al07;al09;al10;al11;al12;aw01;aw02;aw04;aw05;aw07;aw08;aw09;aw10;ew04;ew10;ew12;ew15;ew29;he03;he04;he06;he07;lm01;lm03;lm04;lm05;lm07;lm08;lm10;lm12;lm15;pc02;pc04;pc05;pc07;pc08;pc11;pc12;pc15;pi04;pi05;pi06;pi07;pi08;pi10;pp01;pp02;pp03;pp04;pp05;pp06;pp07;pp09;pp10;tw02;tw05;tw07;tw18;tw25;tz01;tz03;tz12;tz13
+Darkball (Halloween Town),327,xa_ex_2281,xa_ex_2280,,1,0,1,only fliers,nm04;nm05;nm09
+Defender,332,xa_ex_2340,xa_ex_2340,,0,0,1,,aw01;aw02;aw07;aw08;aw09;aw10;ew19;he06;he07;pc02;pc03;pc04;pc05;pc07;pc08;pc10;pc11;pc12;pc15;tw08;tw18;tw25
+Fat Bandit,305,xa_ex_2060,xa_ex_2060,,0,0,1,,al02;al03;al06;al07;al09;al10;al11;al12;al17;ew21;he03;he04;he06;he07;pi03;pi05;pi07;pi08
+Gargoyle,321,xa_ex_2220,xa_ex_2220,,1,0,1,only fliers,he03;he06;he07
+Gargoyle (Halloween Town),321,xa_ex_2221,xa_ex_2220,,1,0,1,only fliers,ew23;nm01;nm03;nm04;nm05;nm07;nm09
+Green Requiem,313,xa_ex_2140,xa_ex_2140,,1,0,1,only fliers,al05;al06;al07;al10;aw04;ew18;he03;he04;he06;he07;pc04;pc07;pc11;pi04;pi06;pi07;pi08;pi10;pi11;tw02;tw05;tw18;tz03;tz12
+Invisible,328,xa_ex_2290,xa_ex_2290,,1,0,1,only fliers,ew03;ew04;ew09;ew10;ew12;ew15;ew26;ew29;he03;he04;he06;he07
+Large Body,304,xa_ex_2050,xa_ex_2050,,0,0,1,,al03;al04;al06;al07;al17;aw01;aw02;aw04;aw05;aw07;aw08;aw09;aw10;ew17;he03;he04;he06;he07;pc02;pc05;pc08;pc10;pc15;pi03;pi05;pi07;pi08;pi10;pi11;tw02;tw18
+Pirate,309,xa_ex_2100,xa_ex_2100,,0,0,1,not Defender in pp01;not Defender in pp02,ew24;he03;he04;he06;he07;pi03;pi04;pi05;pi06;pi07;pi08;pi10;pp01;pp02;pp03;pp04;pp05;pp06;pp07;pp09
+Powerwild,302,xa_ex_2030,xa_ex_2030,,0,0,1,,ew20;he03;he04;he06;he07;pi03;pi04;pi05;pi06;pi10;pi11;tz01;tz03;tz07;tz12;tz13
+Red Nocturne,310,xa_ex_2110,xa_ex_2110,,1,0,1,only fliers,aw01;aw02;aw04;aw05;aw07;aw08;aw09;aw10;ew18;he03;he04;he06;he07;pc02;pc07;pc11;pi04;pi06;pi07;pi08;pi10;pi11;tw02;tw03;tw05;tw07;tw08;tw25
+Screwdiver,324,xa_ex_2250,xa_ex_2250,,1,0,1,only fliers,ew22;lm01;lm03;lm04;lm05;lm08;lm15
+Sea Neon,306,xa_ex_2070,xa_ex_2070,,1,0,1,only fliers,ew22;lm01;lm02;lm03;lm04;lm05;lm06;lm07;lm08;lm15
+Search Ghost,322,xa_ex_2230,xa_ex_2230,,1,0,1,only fliers,aw01;aw02;aw04;aw05;aw07;aw08;aw09;he03;he04;he06;he07;lm01;lm02;lm03;lm04;lm05;lm06;lm07;lm08;lm10;lm11;lm12;lm13;lm15;pi04;pi05;pi06;pi08;pi10;pp01;pp02;pp03;pp04;pp05;pp06;pp07;pp10;tw02;tw05;tw06;tw18
+Search Ghost (Halloween Town),322,xa_ex_2231,xa_ex_2230,,1,0,1,only fliers,ew23;nm01;nm03;nm04;nm05;nm07;nm08;nm09;nm10
+Shadow,301,xa_ex_2020,xa_ex_2020,,0,0,1,,al03;al04;al05;al06;al07;al10;al11;al12;aw01;aw02;aw04;aw05;aw07;aw08;aw09;aw10;dh02;dh04;dh05;di01;di06;di09;ew10;ew31;he03;he04;he06;he07;pc02;pc04;pc05;pc07;pc10;pc11;pc15;pi04;pi05;pi06;pi07;pi08;pi10;pp01;pp02;pp03;pp04;pp05;pp06;pp07;tw01;tw02;tw03;tw05;tw07;tw08;tw18;tw25;tz01;tz03;tz12;tz13
+Shadow (Halloween Town),301,xa_ex_2021,xa_ex_2020,,0,0,1,,nm01;nm03;nm04;nm05;nm07;nm09
+Sheltering Zone,307,xa_ex_2080,xa_ex_2080,,1,0,1,only fliers,ew22;lm01;lm03;lm04;lm05;lm07;lm15
+Soldier,300,xa_ex_2010,xa_ex_2010,,0,0,1,,al03;al06;aw01;aw02;aw04;aw05;aw07;aw08;aw09;aw10;ew17;he03;he06;pc04;pc07;pc15;pi04;pi08;pi10;tw02;tw03;tw05;tw06;tw08;tw18;tw25
+Wight Knight,319,xa_ex_2200,xa_ex_2200,,0,0,1,,he03;he04;he06;he07
+Wight Knight (Halloween Town),319,xa_ex_2201,xa_ex_2200,,0,0,1,,ew23;nm01;nm03;nm04;nm05;nm07;nm08;nm09
+Wizard,314,xa_ex_2150,xa_ex_2150,,1,0,1,only fliers,al04;al06;al07;al09;al10;al12;aw01;aw05;aw07;aw08;aw09;aw10;ew18;he03;he07;pc02;pc03;pc04;pc05;pc07;pc08;pc10;pc11;pc15;tw05;tw08;tw18;tz03;tz13
+Wizard (Halloween Town),314,xa_ex_2151,xa_ex_2150,,1,0,1,only fliers,nm03;nm05;nm09
+Wyvern,330,xa_ex_2320,xa_ex_2320,,1,0,1,only fliers,al02;al10;al11;al17;aw02;aw07;aw08;aw09;ew19;he03;he04;he06;he07;nm05;pc02;pc04;pc05;pc08;pc10;pc15;pp10;tw02;tw18;tz01;tz03;tz12;tz13
+Yellow Opera,312,xa_ex_2130,xa_ex_2130,,1,0,1,only fliers,al03;al04;al06;al07;al10;aw01;aw02;aw04;aw05;aw07;aw09;aw10;ew18;he03;he06;he07;pc03;pc10;pc11;pi06;pi07;pi08;pi10;pi11;pp01;pp05;pp07;tw02;tw05;tw08;tw18
+Ansem (First Fight),536,xa_ex_1630,xa_ex_1630,,1,1,1,,ansem_first
+Ansem (Second Fight),536,xa_ex_1630,xa_ex_1630,,1,1,1,,ansem_second
+Ansem-Riku,532,xa_ex_1580,xa_ex_1580,,0,1,1,,riku_ansem
+Anti-Sora,410,xa_pp_3030,xa_pp_3030,,0,1,1,,anti_sora
+Behemoth,329,xa_ex_2310,xa_ex_2310,,0,1,1,,behemoth_hollow_bastion
+Captain Hook,512,xa_pp_3000,xa_pp_3000,,0,1,1,,captain_hook
+Cave of Wonders Guardian,515,xa_al_3060,xa_al_3060,,0,1,1,,cave_of_wonders_tiger
+Cerberus,505,xa_he_3020,xa_he_3020,,0,1,1,,cerberus
+Chernabog,514,xa_pc_3020,xa_pc_3020,,0,1,1,,chernabog
+Clayton,500,xa_tz_3010,xa_tz_3010,,0,1,1,,clayton_and_stealth_sneak
+Cloud (Hades Cup),519,xa_ex_1150,xa_ex_1150,cup,0,1,1,,hades_cup_cloud
+Cloud (Hercules Cup),519,xa_ex_1150,xa_ex_1150,cup,0,1,1,,hercules_cup_cloud
+Cloud (Olympus Coliseum),519,xa_ex_1150,xa_ex_1150,story,0,1,1,,cloud
+Darkside (Awakening),400,xa_di_3000,xa_di_3000,,0,1,1,,darkside_awakening+darkside_awakening_second
+Darkside (Destiny Islands),400,xa_di_3000,xa_di_3000,,0,1,1,,darkside_destiny_islands
+Darkside (End of the World),400,xa_di_3000,xa_di_3000,,0,1,1,,ansem_darkside
+Dragon Maleficent,513,xa_pc_3000,xa_pc_3000,,0,1,1,,dragon_maleficent
+Genie Jafar,502,xa_al_3020,xa_al_3020,,1,1,1,,genie_jafar
+Giant Ursula,507,xa_lm_3000,xa_lm_3000,,1,1,1,only fliers,ursula_giant
+Glut,510,xa_lm_3030,xa_lm_3030,,1,1,1,only fliers,glut_first_fight
+Guard Armor,401,xa_tw_3000,xa_tw_3000,,0,1,1,,guard_armor
+Hades (Hades Cup),516,xa_he_1010,xa_he_1010,,1,1,1,,hades_cup_hades
+Hades (Olympus Coliseum),516,xa_he_1010,xa_he_1010,,1,1,1,,hades
+Hercules,520,xa_ex_4010,xa_ex_4010,,0,1,1,,hercules_cup_hercules
+Ice Titan,504,xa_he_3010,xa_he_3010,,0,1,1,,ice_titan
+Jafar,501,xa_al_3010,xa_al_3010,,1,1,1,,jafar
+Kurt Zisa,411,xa_al_3050,xa_al_3050,,0,1,1,,kurt_zisa
+Leon (Hades Cup),517,xa_ex_1030,xa_ex_1030,cup,0,1,1,,hades_cup_leon
+Leon (Pegasus Cup),517,xa_ex_1030,xa_ex_1030,cup,0,1,1,,pegasus_cup_leon
+Leon (Traverse Town),517,xa_ex_1030,xa_ex_1030,traverse_town,0,1,1,,leon_first_district
+Maleficent,529,xa_ex_1090,xa_ex_1090,,1,1,1,,maleficent
+Oogie Boogie,511,xa_nm_3000,xa_nm_3000,,0,1,1,,oogie_boogie
+Oogie's Manor,527,xa_nm_3010,xa_nm_3010,,0,1,0,,oogies_manor
+Opposite Armor,402,xa_tw_3010,xa_tw_3010,,1,1,1,,opposite_armor+opposite_armor_second
+Parasite Cage (Bowels),408,xa_pi_3000,xa_pi_3000,bowels,0,1,1,,parasite_cage_bowels+parasite_cage_bowels_second
+Parasite Cage (Stomach),408,xa_pi_3000,xa_pi_3000,stomach,0,1,1,,parasite_cage_stomach+parasite_cage_stomach_second
+Phantom,409,xa_pp_3010,xa_pp_3010,,1,1,0,,phantom
+Pot Centipede,407,xa_al_3030,xa_al_3030,,0,1,1,,pot_centipede
+Riku,531,xa_ex_1160,xa_ex_1160,,0,1,1,,riku_hollow_bastion
+Rock Titan,503,xa_he_3000,xa_he_3000,,0,1,1,,
+Sabor (Camp),506,xa_tz_3000,xa_tz_3000,,0,1,1,,sabor_camp
+Sabor (Tree House),506,xa_tz_3000,xa_tz_3000,,0,1,1,,sabor_tree_house
+Selphie,18,xa_di_1020,xa_di_1020,,0,1,1,,selphie_first_day+selphie_second_day
+Sephiroth,538,xa_ex_3000,xa_ex_3000,,0,1,1,,sephiroth
+Stealth Sneak,405,xa_tz_3020,xa_tz_3020,,0,1,1,,
+Tidus,13,xa_di_1010,xa_di_1010,,0,1,1,,tidus_first_day+tidus_second_day
+Trickmaster,404,xa_aw_3000,xa_aw_3000,,0,1,1,,trickmaster
+Unknown,539,xa_ex_3010,xa_ex_3010,,0,1,1,,unknown
+Ursula,521,xa_lm_1050,xa_lm_1050,,1,1,1,only fliers,ursula
+Wakka,14,xa_di_1030,xa_di_1030,,0,1,1,,wakka_first_day+wakka_second_day
+World of Chaos,413,xa_ew_3020,xa_ew_3020,,1,1,0,,
+Yuffie (Hades Cup),518,xa_ex_1040,xa_ex_1040,hades_cup,0,1,1,,hades_cup_yuffie
+Yuffie (Pegasus Cup),518,xa_ex_1040,xa_ex_1040,cup,0,1,1,,pegasus_cup_yuffie

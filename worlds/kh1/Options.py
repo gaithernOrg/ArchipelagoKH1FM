@@ -535,6 +535,27 @@ class OneHP(Toggle):
     """
     display_name = "One HP"
 
+class RandomizeEnemies(Toggle):
+    """
+    If on, the regular Heartless in each room are replaced with random ones.
+
+    Flying Heartless are only replaced with other flying ones, and Heartless in Atlantica always fly or swim.
+
+    Rare Heartless and mushrooms are not moved. A few Heartless that the story needs also stay the same.
+    """
+    display_name = "Randomize Enemies"
+
+class RandomizeBosses(Toggle):
+    """
+    If on, most bosses are replaced with random other bosses, including those in the Olympus Coliseum cups,
+    the super bosses, the required Glut fight, and Tidus, Selphie and Wakka.
+
+    A replacement has the HP and stats of the boss it replaces.
+
+    Logic does not take into account which boss is where.
+    """
+    display_name = "Randomize Bosses"
+
 class FourByThree(Toggle):
     """
     If on, changes the aspect ratio to 4 by 3.
@@ -873,6 +894,8 @@ class KH1Options(PerGameCommonOptions):
     mythril_in_pool: MythrilInPool
     mythril_price: MythrilPrice
     one_hp: OneHP
+    randomize_enemies: RandomizeEnemies
+    randomize_bosses: RandomizeBosses
     four_by_three: FourByThree
     auto_attack: AutoAttack
     beep_hack: BeepHack
@@ -973,6 +996,10 @@ kh1_option_groups = [
         SpellMPCostMax,
         IndividualSpellLevelCosts,
         ScalingSpellPotency,
+    ]),
+    OptionGroup("Enemies", [
+        RandomizeEnemies,
+        RandomizeBosses,
     ]),
     OptionGroup("Toggles", [
         EXPZeroInPool,
