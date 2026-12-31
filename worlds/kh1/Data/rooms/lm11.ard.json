@@ -1,0 +1,11 @@
+{
+  "ard": "lm11.ard",
+  "world": "Atlantica",
+  "world_id": 9,
+  "room": "Cavern Nook",
+  "exclude": [],
+  "enemies": [
+    "Search Ghost"
+  ],
+  "bosses": []
+}

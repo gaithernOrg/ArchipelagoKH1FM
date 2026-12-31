@@ -1,0 +1,12 @@
+{
+  "ard": "pc13.ard",
+  "world": "Hollow Bastion",
+  "world_id": 15,
+  "room": "Castle Chapel",
+  "exclude": [],
+  "enemies": [],
+  "bosses": [
+    "Dragon Maleficent",
+    "Unknown"
+  ]
+}

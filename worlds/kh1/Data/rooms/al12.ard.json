@@ -1,0 +1,15 @@
+{
+  "ard": "al12.ard",
+  "world": "Agrabah",
+  "world_id": 8,
+  "room": "Treasure Room",
+  "exclude": [],
+  "enemies": [
+    "Fat Bandit",
+    "Bandit",
+    "Wizard",
+    "Darkball",
+    "Shadow"
+  ],
+  "bosses": []
+}

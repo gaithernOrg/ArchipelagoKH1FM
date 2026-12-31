@@ -1,0 +1,20 @@
+{
+  "ard": "pc05.ard",
+  "world": "Hollow Bastion",
+  "world_id": 15,
+  "room": "Entrance Hall",
+  "exclude": [],
+  "enemies": [
+    "Shadow",
+    "Wizard",
+    "Darkball",
+    "Defender",
+    "Large Body",
+    "Blue Rhapsody",
+    "Wyvern",
+    "Air Soldier"
+  ],
+  "bosses": [
+    "Riku"
+  ]
+}

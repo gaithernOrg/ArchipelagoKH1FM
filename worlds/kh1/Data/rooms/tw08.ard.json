@@ -1,0 +1,17 @@
+{
+  "ard": "tw08.ard",
+  "world": "Traverse Town",
+  "world_id": 3,
+  "room": "Hallway",
+  "exclude": [],
+  "enemies": [
+    "Soldier",
+    "Shadow",
+    "Red Nocturne",
+    "Blue Rhapsody",
+    "Yellow Opera",
+    "Wizard",
+    "Defender"
+  ],
+  "bosses": []
+}

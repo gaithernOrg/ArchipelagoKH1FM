@@ -1,0 +1,17 @@
+{
+  "ard": "tz01.ard",
+  "world": "Deep Jungle",
+  "world_id": 5,
+  "room": "Treehouse",
+  "exclude": [],
+  "enemies": [
+    "Shadow",
+    "Powerwild",
+    "Bouncywild",
+    "Darkball",
+    "Wyvern"
+  ],
+  "bosses": [
+    "Sabor (Tree House)"
+  ]
+}

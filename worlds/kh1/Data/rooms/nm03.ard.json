@@ -1,0 +1,15 @@
+{
+  "ard": "nm03.ard",
+  "world": "Halloween Town",
+  "world_id": 10,
+  "room": "Graveyard",
+  "exclude": [],
+  "enemies": [
+    "Wight Knight (Halloween Town)",
+    "Gargoyle (Halloween Town)",
+    "Shadow (Halloween Town)",
+    "Search Ghost (Halloween Town)",
+    "Wizard (Halloween Town)"
+  ],
+  "bosses": []
+}

@@ -1,0 +1,11 @@
+{
+  "ard": "ew24.ard",
+  "world": "End of the World",
+  "world_id": 16,
+  "room": "World Terminus: Neverland",
+  "exclude": [],
+  "enemies": [
+    "Pirate"
+  ],
+  "bosses": []
+}

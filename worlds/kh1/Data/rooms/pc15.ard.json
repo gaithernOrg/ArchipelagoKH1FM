@@ -1,0 +1,19 @@
+{
+  "ard": "pc15.ard",
+  "world": "Hollow Bastion",
+  "world_id": 15,
+  "room": "Grand Hall",
+  "exclude": [],
+  "enemies": [
+    "Large Body",
+    "Wizard",
+    "Defender",
+    "Shadow",
+    "Soldier",
+    "Wyvern",
+    "Darkball"
+  ],
+  "bosses": [
+    "Ansem-Riku"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "ard": "pi05.ard",
+  "world": "Monstro",
+  "world_id": 12,
+  "room": "Monstro: Bowels",
+  "exclude": [],
+  "enemies": [
+    "Pirate",
+    "Air Pirate",
+    "Darkball",
+    "Shadow",
+    "Large Body",
+    "Air Soldier",
+    "Search Ghost",
+    "Powerwild",
+    "Bouncywild",
+    "Fat Bandit",
+    "Bandit"
+  ],
+  "bosses": [
+    "Parasite Cage (Bowels)"
+  ]
+}

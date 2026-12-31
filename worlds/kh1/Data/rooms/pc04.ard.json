@@ -1,0 +1,18 @@
+{
+  "ard": "pc04.ard",
+  "world": "Hollow Bastion",
+  "world_id": 15,
+  "room": "High Tower",
+  "exclude": [],
+  "enemies": [
+    "Shadow",
+    "Wizard",
+    "Darkball",
+    "Wyvern",
+    "Defender",
+    "Soldier",
+    "Green Requiem",
+    "Air Soldier"
+  ],
+  "bosses": []
+}

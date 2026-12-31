@@ -1,0 +1,11 @@
+{
+  "ard": "ew26.ard",
+  "world": "End of the World",
+  "world_id": 16,
+  "room": "World Terminus: Hollow Bastion",
+  "exclude": [],
+  "enemies": [
+    "Invisible"
+  ],
+  "bosses": []
+}

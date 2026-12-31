@@ -1,0 +1,11 @@
+{
+  "ard": "di06.ard",
+  "world": "Destiny Islands",
+  "world_id": 1,
+  "room": "Seashore (Day 3)",
+  "exclude": [],
+  "enemies": [
+    "Shadow"
+  ],
+  "bosses": []
+}

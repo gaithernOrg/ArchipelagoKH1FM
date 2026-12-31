@@ -1,0 +1,15 @@
+{
+  "ard": "al11.ard",
+  "world": "Agrabah",
+  "world_id": 8,
+  "room": "Bottomless Hall",
+  "exclude": [],
+  "enemies": [
+    "Shadow",
+    "Fat Bandit",
+    "Bandit",
+    "Darkball",
+    "Wyvern"
+  ],
+  "bosses": []
+}

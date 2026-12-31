@@ -1,0 +1,14 @@
+{
+  "ard": "pc03.ard",
+  "world": "Hollow Bastion",
+  "world_id": 15,
+  "room": "Great Crest",
+  "exclude": [],
+  "enemies": [
+    "Wizard",
+    "Defender",
+    "Yellow Opera",
+    "Air Soldier"
+  ],
+  "bosses": []
+}

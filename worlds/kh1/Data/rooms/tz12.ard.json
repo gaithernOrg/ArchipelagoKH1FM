@@ -1,0 +1,18 @@
+{
+  "ard": "tz12.ard",
+  "world": "Deep Jungle",
+  "world_id": 5,
+  "room": "Jungle: Cliff",
+  "exclude": [],
+  "enemies": [
+    "Powerwild",
+    "Green Requiem",
+    "Wyvern",
+    "Shadow",
+    "Bouncywild",
+    "Darkball"
+  ],
+  "bosses": [
+    "Clayton"
+  ]
+}

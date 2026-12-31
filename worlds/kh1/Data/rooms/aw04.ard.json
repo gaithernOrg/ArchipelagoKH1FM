@@ -1,0 +1,20 @@
+{
+  "ard": "aw04.ard",
+  "world": "Wonderland",
+  "world_id": 4,
+  "room": "Queen's Castle",
+  "exclude": [],
+  "enemies": [
+    "Shadow",
+    "Search Ghost",
+    "Soldier",
+    "Large Body",
+    "Red Nocturne",
+    "Blue Rhapsody",
+    "Yellow Opera",
+    "Green Requiem",
+    "Air Soldier",
+    "Darkball"
+  ],
+  "bosses": []
+}

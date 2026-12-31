@@ -1,0 +1,21 @@
+{
+  "ard": "aw09.ard",
+  "world": "Wonderland",
+  "world_id": 4,
+  "room": "Bizarre Room (Upside Down)",
+  "exclude": [],
+  "enemies": [
+    "Yellow Opera",
+    "Wizard",
+    "Air Soldier",
+    "Darkball",
+    "Defender",
+    "Shadow",
+    "Wyvern",
+    "Large Body",
+    "Search Ghost",
+    "Soldier",
+    "Red Nocturne"
+  ],
+  "bosses": []
+}

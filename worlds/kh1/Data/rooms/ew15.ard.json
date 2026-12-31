@@ -1,0 +1,13 @@
+{
+  "ard": "ew15.ard",
+  "world": "End of the World",
+  "world_id": 16,
+  "room": "Giant Crevasse",
+  "exclude": [],
+  "enemies": [
+    "Darkball",
+    "Invisible",
+    "Angel Star"
+  ],
+  "bosses": []
+}

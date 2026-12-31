@@ -1,0 +1,12 @@
+{
+  "ard": "ew04.ard",
+  "world": "End of the World",
+  "world_id": 16,
+  "room": "Final Dimension?",
+  "exclude": [],
+  "enemies": [
+    "Darkball",
+    "Invisible"
+  ],
+  "bosses": []
+}

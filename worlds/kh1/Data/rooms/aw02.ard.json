@@ -1,0 +1,23 @@
+{
+  "ard": "aw02.ard",
+  "world": "Wonderland",
+  "world_id": 4,
+  "room": "Bizarre Room (Small)",
+  "exclude": [],
+  "enemies": [
+    "Blue Rhapsody",
+    "Yellow Opera",
+    "Air Soldier",
+    "Darkball",
+    "Defender",
+    "Wyvern",
+    "Shadow",
+    "Large Body",
+    "Search Ghost",
+    "Soldier",
+    "Red Nocturne"
+  ],
+  "bosses": [
+    "Trickmaster"
+  ]
+}

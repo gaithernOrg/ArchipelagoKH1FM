@@ -1,24 +1,13 @@
-from .Data import ENEMIES
+from .Data import ENEMIES, ROOMS
 
 HALLOWEEN_TOWN_VERSION = " (Halloween Town)"
-WORLD_NUMBERS = {
-    "dh": 0,
-    "di": 1,
-    "tw": 3,
-    "aw": 4,
-    "tz": 5,
-    "al": 8,
-    "lm": 9,
-    "nm": 10,
-    "he": 11,
-    "pi": 12,
-    "pp": 13,
-    "pc": 15,
-    "ew": 16,
-}
 
-HEARTLESS = [name for name, enemy in ENEMIES.items() if enemy.can_be_a_replacement and not enemy.is_boss]
-BOSSES = [name for name, enemy in ENEMIES.items() if enemy.can_be_a_replacement and enemy.is_boss]
+ENEMIES_THAT_STAY_HOME = ["Battleship", "Oogie's Manor", "Phantom"]
+BOSSES_THAT_KEEP_THEIR_FIGHT = ["Phantom"]
+
+REPLACEMENTS = [name for name in ENEMIES if name not in ENEMIES_THAT_STAY_HOME]
+HEARTLESS = [name for name in REPLACEMENTS if not ENEMIES[name].is_boss]
+BOSSES = [name for name in REPLACEMENTS if ENEMIES[name].is_boss]
 
 
 def has_right_version(old_enemy, new_enemy):
@@ -27,62 +16,64 @@ def has_right_version(old_enemy, new_enemy):
     return not new_enemy.endswith(HALLOWEEN_TOWN_VERSION)
 
 
-def can_replace(old_enemy, new_enemy):
-    restrictions = ENEMIES[old_enemy].restrictions
+def can_replace(old_enemy, new_enemy, room):
+    if new_enemy in room.exclude:
+        return False
     if ENEMIES[new_enemy].model == ENEMIES[old_enemy].model:
         return False
-    if "only fliers" in restrictions and not ENEMIES[new_enemy].flies:
-        return False
-    if "not " + new_enemy in restrictions:
+    if ENEMIES[old_enemy].flies and not ENEMIES[new_enemy].flies:
         return False
     return has_right_version(old_enemy, new_enemy)
 
 
-def can_replace_in_room(old_enemy, new_enemy, room_name):
-    restrictions = ENEMIES[old_enemy].restrictions
-    if "not " + new_enemy + " in " + room_name in restrictions:
-        return False
-    return can_replace(old_enemy, new_enemy)
-
-
 def draw_heartless(random):
     drawn_heartless = {}
-    for old_enemy, enemy in ENEMIES.items():
-        if enemy.is_boss:
-            continue
-        for room_name in enemy.places:
-            choices = [name for name in HEARTLESS if can_replace_in_room(old_enemy, name, room_name)]
-            enemies_in_room = drawn_heartless.setdefault(room_name, {})
+    for room_name, room in ROOMS.items():
+        enemies_in_room = {}
+        for old_enemy in room.enemies:
+            choices = [name for name in HEARTLESS if can_replace(old_enemy, name, room)]
             enemies_in_room[old_enemy] = random.choice(choices)
-    return dict(sorted(drawn_heartless.items()))
+        if enemies_in_room:
+            drawn_heartless[room_name] = enemies_in_room
+    return drawn_heartless
 
 
-def list_boss_fights():
-    fights = []
-    for name, enemy in ENEMIES.items():
-        if enemy.is_boss:
-            for place in enemy.places:
-                fights.append((name, place))
-    return fights
+def find_rooms_of_bosses(requires_flight):
+    rooms_of_bosses = {}
+    for room in ROOMS.values():
+        for boss in room.bosses:
+            if boss in BOSSES_THAT_KEEP_THEIR_FIGHT:
+                continue
+            if ENEMIES[boss].requires_flight == requires_flight:
+                rooms_of_bosses[boss] = room
+    return rooms_of_bosses
 
 
-def are_bosses_allowed(fights, new_bosses):
-    for fight, new_boss in zip(fights, new_bosses):
-        old_boss = fight[0]
-        if not can_replace(old_boss, new_boss):
+def are_bosses_allowed(drawn_bosses, rooms_of_bosses):
+    for old_boss, new_boss in drawn_bosses.items():
+        if not can_replace(old_boss, new_boss, rooms_of_bosses[old_boss]):
             return False
     return True
 
 
+def shuffle_bosses(random, old_bosses, new_bosses):
+    shuffled_bosses = random.sample(new_bosses, len(old_bosses))
+    return dict(zip(old_bosses, shuffled_bosses))
+
+
+def draw_group_of_bosses(random, requires_flight):
+    rooms_of_bosses = find_rooms_of_bosses(requires_flight)
+    old_bosses = list(rooms_of_bosses)
+    new_bosses = [name for name in BOSSES if ENEMIES[name].requires_flight == requires_flight]
+    drawn_bosses = shuffle_bosses(random, old_bosses, new_bosses)
+    while not are_bosses_allowed(drawn_bosses, rooms_of_bosses):
+        drawn_bosses = shuffle_bosses(random, old_bosses, new_bosses)
+    return drawn_bosses
+
+
 def draw_bosses(random):
-    fights = list_boss_fights()
-    new_bosses = random.sample(BOSSES, len(fights))
-    while not are_bosses_allowed(fights, new_bosses):
-        new_bosses = random.sample(BOSSES, len(fights))
-    drawn_bosses = {}
-    for fight, new_boss in zip(fights, new_bosses):
-        place = fight[1]
-        drawn_bosses[place] = new_boss
+    drawn_bosses = draw_group_of_bosses(random, requires_flight=False)
+    drawn_bosses.update(draw_group_of_bosses(random, requires_flight=True))
     return drawn_bosses
 
 
@@ -97,10 +88,9 @@ def get_enemy_swaps(drawn_heartless):
             }
             swaps_in_room[ENEMIES[old_enemy].model] = swap
             swaps_in_room[ENEMIES[old_enemy].motions] = swap
-        world_number = WORLD_NUMBERS[room_name[:2]]
-        area_number = int(room_name[2:]) - 1
-        swaps_in_world = enemy_swaps.setdefault(str(world_number), {})
-        swaps_in_world[str(area_number)] = swaps_in_room
+        room = ROOMS[room_name]
+        swaps_in_world = enemy_swaps.setdefault(str(room.world_number), {})
+        swaps_in_world[str(room.area_number)] = swaps_in_room
     return enemy_swaps
 
 
@@ -114,12 +104,6 @@ def get_replacement_name(boss):
 
 def get_boss_swaps(drawn_bosses):
     boss_swaps = {}
-    for place, new_boss in drawn_bosses.items():
-        for place_name in place.split("+"):
-            boss_swaps[place_name] = get_replacement_name(new_boss)
+    for old_boss, new_boss in drawn_bosses.items():
+        boss_swaps[old_boss] = get_replacement_name(new_boss)
     return boss_swaps
-
-
-def get_fight_name(place):
-    first_place = place.split("+")[0]
-    return first_place.replace("_", " ").title()

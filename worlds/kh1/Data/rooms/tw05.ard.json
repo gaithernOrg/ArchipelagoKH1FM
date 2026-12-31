@@ -1,0 +1,19 @@
+{
+  "ard": "tw05.ard",
+  "world": "Traverse Town",
+  "world_id": 3,
+  "room": "Alleyway",
+  "exclude": [],
+  "enemies": [
+    "Red Nocturne",
+    "Blue Rhapsody",
+    "Yellow Opera",
+    "Green Requiem",
+    "Wizard",
+    "Search Ghost",
+    "Darkball",
+    "Soldier",
+    "Shadow"
+  ],
+  "bosses": []
+}

@@ -1,0 +1,15 @@
+{
+  "ard": "ew31.ard",
+  "world": "End of the World",
+  "world_id": 16,
+  "room": null,
+  "exclude": [],
+  "enemies": [
+    "Shadow"
+  ],
+  "bosses": [
+    "Ansem (First Fight)",
+    "Ansem (Second Fight)",
+    "Darkside (End of the World)"
+  ]
+}

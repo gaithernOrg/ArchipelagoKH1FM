@@ -1,0 +1,22 @@
+{
+  "ard": "pi08.ard",
+  "world": "Monstro",
+  "world_id": 12,
+  "room": "Monstro: Chamber 3",
+  "exclude": [],
+  "enemies": [
+    "Soldier",
+    "Large Body",
+    "Red Nocturne",
+    "Blue Rhapsody",
+    "Darkball",
+    "Fat Bandit",
+    "Bandit",
+    "Pirate",
+    "Shadow",
+    "Yellow Opera",
+    "Green Requiem",
+    "Search Ghost"
+  ],
+  "bosses": []
+}

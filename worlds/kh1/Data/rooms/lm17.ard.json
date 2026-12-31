@@ -1,0 +1,11 @@
+{
+  "ard": "lm17.ard",
+  "world": "Atlantica",
+  "world_id": 9,
+  "room": null,
+  "exclude": [],
+  "enemies": [],
+  "bosses": [
+    "Giant Ursula"
+  ]
+}

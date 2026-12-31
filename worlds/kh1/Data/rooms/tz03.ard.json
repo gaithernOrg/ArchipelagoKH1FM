@@ -1,0 +1,19 @@
+{
+  "ard": "tz03.ard",
+  "world": "Deep Jungle",
+  "world_id": 5,
+  "room": "Bamboo Thicket",
+  "exclude": [],
+  "enemies": [
+    "Shadow",
+    "Powerwild",
+    "Bouncywild",
+    "Darkball",
+    "Wyvern",
+    "Green Requiem",
+    "Wizard"
+  ],
+  "bosses": [
+    "Sabor (Bamboo Thicket)"
+  ]
+}

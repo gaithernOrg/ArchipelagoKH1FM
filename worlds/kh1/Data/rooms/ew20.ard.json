@@ -1,0 +1,12 @@
+{
+  "ard": "ew20.ard",
+  "world": "End of the World",
+  "world_id": 16,
+  "room": "World Terminus: Deep Jungle",
+  "exclude": [],
+  "enemies": [
+    "Powerwild",
+    "Bouncywild"
+  ],
+  "bosses": []
+}

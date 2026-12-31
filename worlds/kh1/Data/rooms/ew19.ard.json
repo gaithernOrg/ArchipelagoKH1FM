@@ -1,0 +1,13 @@
+{
+  "ard": "ew19.ard",
+  "world": "End of the World",
+  "world_id": 16,
+  "room": "World Terminus: Olympus Coliseum",
+  "exclude": [],
+  "enemies": [
+    "Air Soldier",
+    "Wyvern",
+    "Defender"
+  ],
+  "bosses": []
+}

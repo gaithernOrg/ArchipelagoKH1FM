@@ -1,0 +1,12 @@
+{
+  "ard": "lm12.ard",
+  "world": "Atlantica",
+  "world_id": 9,
+  "room": "Tidal Abyss",
+  "exclude": [],
+  "enemies": [
+    "Darkball",
+    "Search Ghost"
+  ],
+  "bosses": []
+}

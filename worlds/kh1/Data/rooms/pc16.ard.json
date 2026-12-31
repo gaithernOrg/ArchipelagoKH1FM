@@ -1,0 +1,11 @@
+{
+  "ard": "pc16.ard",
+  "world": "Hollow Bastion",
+  "world_id": 15,
+  "room": "Dark Depths",
+  "exclude": [],
+  "enemies": [],
+  "bosses": [
+    "Behemoth"
+  ]
+}

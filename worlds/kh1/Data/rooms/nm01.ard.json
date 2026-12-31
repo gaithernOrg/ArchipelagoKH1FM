@@ -1,0 +1,14 @@
+{
+  "ard": "nm01.ard",
+  "world": "Halloween Town",
+  "world_id": 10,
+  "room": "Guillotine Square",
+  "exclude": [],
+  "enemies": [
+    "Shadow (Halloween Town)",
+    "Search Ghost (Halloween Town)",
+    "Wight Knight (Halloween Town)",
+    "Gargoyle (Halloween Town)"
+  ],
+  "bosses": []
+}

@@ -10,7 +10,7 @@ from .Locations import get_locations_by_group, location_name_groups, location_ta
 from .Options import KH1Options, kh1_option_groups
 from .Regions import connect_entrances, create_regions
 from .Rules import set_rules
-from .EnemyRandomizer import draw_bosses, draw_heartless, get_fight_name
+from .EnemyRandomizer import draw_bosses, draw_heartless
 from .EnemyScaling import get_battle_levels
 from .GenerateJSON import generate_json, get_location_spheres
 from . import Data
@@ -131,8 +131,8 @@ class KH1World(World):
     def write_drawn_enemies(self, spoiler_handle) -> None:
         if self.drawn_bosses:
             spoiler_handle.write(f"\nBosses ({self.player_name}):\n")
-            for place, new_boss in self.drawn_bosses.items():
-                spoiler_handle.write(f"{get_fight_name(place)}: {new_boss}\n")
+            for old_boss, new_boss in self.drawn_bosses.items():
+                spoiler_handle.write(f"{old_boss}: {new_boss}\n")
         if self.drawn_heartless:
             spoiler_handle.write(f"\nEnemies ({self.player_name}):\n")
             for room_name, enemies_in_room in self.drawn_heartless.items():

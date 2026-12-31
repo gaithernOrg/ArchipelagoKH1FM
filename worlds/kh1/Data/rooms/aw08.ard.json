@@ -1,0 +1,21 @@
+{
+  "ard": "aw08.ard",
+  "world": "Wonderland",
+  "world_id": 4,
+  "room": "Bizarre Room (Sideways 2)",
+  "exclude": [],
+  "enemies": [
+    "Shadow",
+    "Air Soldier",
+    "Darkball",
+    "Wyvern",
+    "Large Body",
+    "Search Ghost",
+    "Soldier",
+    "Red Nocturne",
+    "Blue Rhapsody",
+    "Wizard",
+    "Defender"
+  ],
+  "bosses": []
+}

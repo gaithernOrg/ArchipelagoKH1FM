@@ -1,0 +1,11 @@
+{
+  "ard": "ew34.ard",
+  "world": "End of the World",
+  "world_id": 16,
+  "room": "The Void",
+  "exclude": [],
+  "enemies": [
+    "Bitsniper"
+  ],
+  "bosses": []
+}

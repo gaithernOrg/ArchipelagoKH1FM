@@ -1,0 +1,20 @@
+{
+  "ard": "pi06.ard",
+  "world": "Monstro",
+  "world_id": 12,
+  "room": "Monstro: Chamber 1",
+  "exclude": [],
+  "enemies": [
+    "Bandit",
+    "Red Nocturne",
+    "Blue Rhapsody",
+    "Darkball",
+    "Pirate",
+    "Shadow",
+    "Search Ghost",
+    "Green Requiem",
+    "Yellow Opera",
+    "Powerwild"
+  ],
+  "bosses": []
+}

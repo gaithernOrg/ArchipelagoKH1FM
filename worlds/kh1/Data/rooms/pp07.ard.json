@@ -1,0 +1,17 @@
+{
+  "ard": "pp07.ard",
+  "world": "Neverland",
+  "world_id": 13,
+  "room": "Pirate Ship",
+  "exclude": [],
+  "enemies": [
+    "Shadow",
+    "Pirate",
+    "Search Ghost",
+    "Yellow Opera",
+    "Darkball"
+  ],
+  "bosses": [
+    "Anti-Sora"
+  ]
+}

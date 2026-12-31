@@ -1,0 +1,14 @@
+{
+  "ard": "pp04.ard",
+  "world": "Neverland",
+  "world_id": 13,
+  "room": "Ship: Freezer",
+  "exclude": [],
+  "enemies": [
+    "Shadow",
+    "Darkball",
+    "Pirate",
+    "Search Ghost"
+  ],
+  "bosses": []
+}

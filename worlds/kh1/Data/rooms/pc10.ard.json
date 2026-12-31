@@ -1,0 +1,17 @@
+{
+  "ard": "pc10.ard",
+  "world": "Hollow Bastion",
+  "world_id": 15,
+  "room": "Waterway",
+  "exclude": [],
+  "enemies": [
+    "Defender",
+    "Shadow",
+    "Wizard",
+    "Wyvern",
+    "Large Body",
+    "Yellow Opera",
+    "Air Soldier"
+  ],
+  "bosses": []
+}

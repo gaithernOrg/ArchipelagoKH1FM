@@ -1,0 +1,12 @@
+{
+  "ard": "lm02.ard",
+  "world": "Atlantica",
+  "world_id": 9,
+  "room": "Tranquil Grotto",
+  "exclude": [],
+  "enemies": [
+    "Search Ghost",
+    "Sea Neon"
+  ],
+  "bosses": []
+}

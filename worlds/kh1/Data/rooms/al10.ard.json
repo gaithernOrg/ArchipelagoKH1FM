@@ -1,0 +1,18 @@
+{
+  "ard": "al10.ard",
+  "world": "Agrabah",
+  "world_id": 8,
+  "room": "Cave: Hall",
+  "exclude": [],
+  "enemies": [
+    "Shadow",
+    "Fat Bandit",
+    "Yellow Opera",
+    "Green Requiem",
+    "Air Soldier",
+    "Wizard",
+    "Darkball",
+    "Wyvern"
+  ],
+  "bosses": []
+}

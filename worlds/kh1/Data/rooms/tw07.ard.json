@@ -1,0 +1,13 @@
+{
+  "ard": "tw07.ard",
+  "world": "Traverse Town",
+  "world_id": 3,
+  "room": "Red Room",
+  "exclude": ["Defender"],
+  "enemies": [
+    "Red Nocturne",
+    "Darkball",
+    "Shadow"
+  ],
+  "bosses": []
+}

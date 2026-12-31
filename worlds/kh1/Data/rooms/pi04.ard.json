@@ -1,0 +1,21 @@
+{
+  "ard": "pi04.ard",
+  "world": "Monstro",
+  "world_id": 12,
+  "room": "Monstro: Throat",
+  "exclude": [],
+  "enemies": [
+    "Shadow",
+    "Green Requiem",
+    "Air Soldier",
+    "Search Ghost",
+    "Soldier",
+    "Powerwild",
+    "Red Nocturne",
+    "Darkball",
+    "Bandit",
+    "Pirate",
+    "Air Pirate"
+  ],
+  "bosses": []
+}

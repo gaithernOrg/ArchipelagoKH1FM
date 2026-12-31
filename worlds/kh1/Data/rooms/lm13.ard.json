@@ -1,0 +1,13 @@
+{
+  "ard": "lm13.ard",
+  "world": "Atlantica",
+  "world_id": 9,
+  "room": "Undersea Gorge",
+  "exclude": [],
+  "enemies": [
+    "Search Ghost"
+  ],
+  "bosses": [
+    "Ursula"
+  ]
+}

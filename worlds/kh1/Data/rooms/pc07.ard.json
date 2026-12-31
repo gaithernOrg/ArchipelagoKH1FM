@@ -1,0 +1,18 @@
+{
+  "ard": "pc07.ard",
+  "world": "Hollow Bastion",
+  "world_id": 15,
+  "room": "Lift Stop",
+  "exclude": [],
+  "enemies": [
+    "Soldier",
+    "Red Nocturne",
+    "Green Requiem",
+    "Air Soldier",
+    "Defender",
+    "Shadow",
+    "Wizard",
+    "Darkball"
+  ],
+  "bosses": []
+}

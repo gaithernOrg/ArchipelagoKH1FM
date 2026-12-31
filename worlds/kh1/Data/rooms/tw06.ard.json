@@ -1,0 +1,13 @@
+{
+  "ard": "tw06.ard",
+  "world": "Traverse Town",
+  "world_id": 3,
+  "room": "Green Room",
+  "exclude": [],
+  "enemies": [
+    "Blue Rhapsody",
+    "Search Ghost",
+    "Soldier"
+  ],
+  "bosses": []
+}

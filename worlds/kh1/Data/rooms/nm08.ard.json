@@ -1,0 +1,14 @@
+{
+  "ard": "nm08.ard",
+  "world": "Halloween Town",
+  "world_id": 10,
+  "room": "Torture Chamber",
+  "exclude": [],
+  "enemies": [
+    "Wight Knight (Halloween Town)",
+    "Search Ghost (Halloween Town)"
+  ],
+  "bosses": [
+    "Oogie Boogie"
+  ]
+}

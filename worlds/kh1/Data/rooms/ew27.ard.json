@@ -1,0 +1,11 @@
+{
+  "ard": "ew27.ard",
+  "world": "End of the World",
+  "world_id": 16,
+  "room": null,
+  "exclude": [],
+  "enemies": [],
+  "bosses": [
+    "Chernabog"
+  ]
+}

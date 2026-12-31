@@ -1,0 +1,16 @@
+{
+  "ard": "tz13.ard",
+  "world": "Deep Jungle",
+  "world_id": 5,
+  "room": "Camp",
+  "exclude": [],
+  "enemies": [
+    "Darkball",
+    "Wyvern",
+    "Shadow",
+    "Powerwild",
+    "Bouncywild",
+    "Wizard"
+  ],
+  "bosses": []
+}

@@ -1,0 +1,15 @@
+{
+  "ard": "nm04.ard",
+  "world": "Halloween Town",
+  "world_id": 10,
+  "room": "Moonlight Hill",
+  "exclude": [],
+  "enemies": [
+    "Shadow (Halloween Town)",
+    "Wight Knight (Halloween Town)",
+    "Search Ghost (Halloween Town)",
+    "Gargoyle (Halloween Town)",
+    "Darkball (Halloween Town)"
+  ],
+  "bosses": []
+}

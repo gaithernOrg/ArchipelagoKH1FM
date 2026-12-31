@@ -1,0 +1,13 @@
+{
+  "ard": "ew29.ard",
+  "world": "End of the World",
+  "world_id": 16,
+  "room": "Linked Worlds",
+  "exclude": [],
+  "enemies": [
+    "Darkball",
+    "Invisible",
+    "Angel Star"
+  ],
+  "bosses": []
+}

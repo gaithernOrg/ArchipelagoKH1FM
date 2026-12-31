@@ -1,0 +1,21 @@
+{
+  "ard": "aw01.ard",
+  "world": "Wonderland",
+  "world_id": 4,
+  "room": "Rabbit Hole",
+  "exclude": [],
+  "enemies": [
+    "Blue Rhapsody",
+    "Yellow Opera",
+    "Wizard",
+    "Air Soldier",
+    "Darkball",
+    "Defender",
+    "Shadow",
+    "Search Ghost",
+    "Soldier",
+    "Red Nocturne",
+    "Large Body"
+  ],
+  "bosses": []
+}

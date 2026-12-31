@@ -1,0 +1,17 @@
+{
+  "ard": "tw03.ard",
+  "world": "Traverse Town",
+  "world_id": 3,
+  "room": "3rd District",
+  "exclude": [],
+  "enemies": [
+    "Soldier",
+    "Shadow",
+    "Red Nocturne",
+    "Blue Rhapsody",
+    "Air Soldier"
+  ],
+  "bosses": [
+    "Guard Armor"
+  ]
+}

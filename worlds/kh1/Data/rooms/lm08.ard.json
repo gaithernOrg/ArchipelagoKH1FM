@@ -1,0 +1,14 @@
+{
+  "ard": "lm08.ard",
+  "world": "Atlantica",
+  "world_id": 9,
+  "room": "Sunken Ship",
+  "exclude": [],
+  "enemies": [
+    "Screwdiver",
+    "Darkball",
+    "Search Ghost",
+    "Sea Neon"
+  ],
+  "bosses": []
+}

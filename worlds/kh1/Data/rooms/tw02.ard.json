@@ -1,0 +1,22 @@
+{
+  "ard": "tw02.ard",
+  "world": "Traverse Town",
+  "world_id": 3,
+  "room": "2nd District",
+  "exclude": [],
+  "enemies": [
+    "Shadow",
+    "Soldier",
+    "Large Body",
+    "Red Nocturne",
+    "Blue Rhapsody",
+    "Yellow Opera",
+    "Green Requiem",
+    "Search Ghost",
+    "Darkball",
+    "Wyvern"
+  ],
+  "bosses": [
+    "Opposite Armor"
+  ]
+}

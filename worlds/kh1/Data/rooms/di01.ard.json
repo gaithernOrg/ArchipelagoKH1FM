@@ -1,0 +1,15 @@
+{
+  "ard": "di01.ard",
+  "world": "Destiny Islands",
+  "world_id": 1,
+  "room": "Seashore",
+  "exclude": [],
+  "enemies": [
+    "Shadow"
+  ],
+  "bosses": [
+    "Selphie",
+    "Tidus",
+    "Wakka"
+  ]
+}

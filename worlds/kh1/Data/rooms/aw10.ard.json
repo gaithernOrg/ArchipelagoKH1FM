@@ -1,0 +1,20 @@
+{
+  "ard": "aw10.ard",
+  "world": "Wonderland",
+  "world_id": 4,
+  "room": "Teaparty Garden",
+  "exclude": [],
+  "enemies": [
+    "Soldier",
+    "Shadow",
+    "Red Nocturne",
+    "Large Body",
+    "Blue Rhapsody",
+    "Yellow Opera",
+    "Wizard",
+    "Air Soldier",
+    "Darkball",
+    "Defender"
+  ],
+  "bosses": []
+}

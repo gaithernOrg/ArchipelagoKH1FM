@@ -1,0 +1,11 @@
+{
+  "ard": "al18.ard",
+  "world": "Agrabah",
+  "world_id": 8,
+  "room": "Cave Core",
+  "exclude": [],
+  "enemies": [],
+  "bosses": [
+    "Genie Jafar"
+  ]
+}

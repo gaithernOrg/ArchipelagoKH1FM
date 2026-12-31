@@ -1,0 +1,18 @@
+{
+  "ard": "pi11.ard",
+  "world": "Monstro",
+  "world_id": 12,
+  "room": "Monstro: Chamber 6",
+  "exclude": [],
+  "enemies": [
+    "Large Body",
+    "Red Nocturne",
+    "Blue Rhapsody",
+    "Air Soldier",
+    "Air Pirate",
+    "Yellow Opera",
+    "Green Requiem",
+    "Powerwild"
+  ],
+  "bosses": []
+}

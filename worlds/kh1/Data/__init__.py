@@ -1,6 +1,7 @@
 import csv
+import json
 from importlib.resources import files
-from typing import Dict, List, NamedTuple, Optional
+from typing import Any, Dict, List, NamedTuple, Optional
 
 
 class SpellLevel(NamedTuple):
@@ -13,16 +14,27 @@ class Enemy(NamedTuple):
     model: str
     motions: str
     flies: bool
+    requires_flight: bool
     is_boss: bool
-    can_be_a_replacement: bool
     version: str
-    restrictions: List[str]
-    places: List[str]
+
+
+class Room(NamedTuple):
+    world_number: int
+    area_number: int
+    exclude: List[str]
+    enemies: List[str]
+    bosses: List[str]
 
 
 def load_rows(file_name: str, encoding: Optional[str] = None) -> List[Dict[str, str]]:
     with files(__name__).joinpath(file_name).open(encoding=encoding) as file:
         return list(csv.DictReader(file))
+
+
+def load_json(file_name: str) -> Any:
+    with files(__name__).joinpath(file_name).open(encoding="utf-8") as file:
+        return json.load(file)
 
 
 def group_spell_levels_by_spell(rows: List[Dict[str, str]]) -> Dict[str, List[SpellLevel]]:
@@ -40,26 +52,37 @@ def group_rows_by_character(rows: List[Dict[str, str]]) -> Dict[str, List[Dict[s
     return rows_by_character
 
 
-def split_names(text: str) -> List[str]:
-    if text == "":
-        return []
-    return text.split(";")
-
-
-def read_enemies(rows: List[Dict[str, str]]) -> Dict[str, Enemy]:
+def read_enemies(entries: Dict[str, Dict[str, Any]]) -> Dict[str, Enemy]:
     enemies_by_name: Dict[str, Enemy] = {}
-    for row in rows:
-        enemies_by_name[row["enemy"]] = Enemy(
-            model=row["model"],
-            motions=row["motions"],
-            flies=row["flies"] == "1",
-            is_boss=row["boss"] == "1",
-            can_be_a_replacement=row["can_be_a_replacement"] == "1",
-            version=row["version"],
-            restrictions=split_names(row["restrictions"]),
-            places=split_names(row["places"]),
+    for name, entry in entries.items():
+        enemies_by_name[name] = Enemy(
+            model=entry["model"],
+            motions=entry["motions"],
+            flies=entry.get("flies", False),
+            requires_flight=entry.get("requires_flight", False),
+            is_boss=entry["is_boss"],
+            version=entry["version"],
         )
     return enemies_by_name
+
+
+def read_room(entry: Dict[str, Any], room_name: str) -> Room:
+    return Room(
+        world_number=entry["world_id"],
+        area_number=int(room_name[2:]) - 1,
+        exclude=entry["exclude"],
+        enemies=entry["enemies"],
+        bosses=entry["bosses"],
+    )
+
+
+def load_rooms() -> Dict[str, Room]:
+    file_names = [file.name for file in files(__name__).joinpath("rooms").iterdir()]
+    rooms: Dict[str, Room] = {}
+    for file_name in sorted(file_names):
+        room_name = file_name.removesuffix(".ard.json")
+        rooms[room_name] = read_room(load_json("rooms/" + file_name), room_name)
+    return rooms
 
 
 items = load_rows("items.csv")
@@ -72,7 +95,7 @@ ability_ap_costs = load_rows("ability_ap_costs.csv", "utf-8")
 spells = load_rows("spells.csv")
 level_up_stats = load_rows("level_up_stats.csv")
 party_level_ups = load_rows("party_level_ups.csv")
-enemies = load_rows("enemies.csv")
+enemies = load_json("enemies.json")
 char_to_kh = load_rows("char_to_kh.csv", "utf-8")
 item_help = load_rows("item_help.csv", "utf-8")
 words = load_rows("words.csv", "utf-8")
@@ -91,6 +114,7 @@ VANILLA_SPELL_LEVEL_COSTS = [int(row["vanilla_cost"]) for row in spells]
 VANILLA_SPELL_COSTS = [30, 30, 100, 100, 100, 200, 200]
 VANILLA_SPELL_EFFECTIVENESS = [int(row["vanilla_effectiveness"]) for row in spells]
 ENEMIES = read_enemies(enemies)
+ROOMS = load_rooms()
 
 VANILLA_LEVEL_UP_STATS = {int(row["level"]): row["item"] for row in level_up_stats}
 VANILLA_PARTY_LEVEL_UPS = group_rows_by_character(party_level_ups)

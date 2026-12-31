@@ -1,0 +1,37 @@
+{
+  "ard": "he07.ard",
+  "world": "Olympus Coliseum",
+  "world_id": 11,
+  "room": "Coliseum: Arena",
+  "exclude": [],
+  "enemies": [
+    "Shadow",
+    "Large Body",
+    "Fat Bandit",
+    "Red Nocturne",
+    "Blue Rhapsody",
+    "Yellow Opera",
+    "Wizard",
+    "Air Soldier",
+    "Wight Knight",
+    "Air Pirate",
+    "Gargoyle",
+    "Search Ghost",
+    "Darkball",
+    "Invisible",
+    "Wyvern",
+    "Angel Star",
+    "Defender",
+    "Powerwild",
+    "Pirate",
+    "Green Requiem",
+    "Bandit",
+    "Battleship"
+  ],
+  "bosses": [
+    "Hades (Hades Cup)",
+    "Hades (Olympus Coliseum)",
+    "Ice Titan",
+    "Sephiroth"
+  ]
+}

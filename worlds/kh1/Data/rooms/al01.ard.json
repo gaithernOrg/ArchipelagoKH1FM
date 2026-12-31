@@ -1,0 +1,11 @@
+{
+  "ard": "al01.ard",
+  "world": "Agrabah",
+  "world_id": 8,
+  "room": "Desert",
+  "exclude": [],
+  "enemies": [],
+  "bosses": [
+    "Kurt Zisa"
+  ]
+}

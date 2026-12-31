@@ -1,0 +1,25 @@
+{
+  "ard": "he04.ard",
+  "world": "Olympus Coliseum",
+  "world_id": 11,
+  "room": "Main Gates",
+  "exclude": [],
+  "enemies": [
+    "Shadow",
+    "Pirate",
+    "Air Pirate",
+    "Air Soldier",
+    "Wight Knight",
+    "Wyvern",
+    "Fat Bandit",
+    "Bandit",
+    "Search Ghost",
+    "Darkball",
+    "Invisible",
+    "Powerwild",
+    "Large Body",
+    "Red Nocturne",
+    "Green Requiem"
+  ],
+  "bosses": []
+}

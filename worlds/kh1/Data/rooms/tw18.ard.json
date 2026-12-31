@@ -1,0 +1,21 @@
+{
+  "ard": "tw18.ard",
+  "world": "Traverse Town",
+  "world_id": 3,
+  "room": "Gizmo Shop",
+  "exclude": [],
+  "enemies": [
+    "Large Body",
+    "Yellow Opera",
+    "Green Requiem",
+    "Air Soldier",
+    "Wizard",
+    "Search Ghost",
+    "Darkball",
+    "Wyvern",
+    "Defender",
+    "Shadow",
+    "Soldier"
+  ],
+  "bosses": []
+}

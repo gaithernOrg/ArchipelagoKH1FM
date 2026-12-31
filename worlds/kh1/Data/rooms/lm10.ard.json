@@ -1,0 +1,12 @@
+{
+  "ard": "lm10.ard",
+  "world": "Atlantica",
+  "world_id": 9,
+  "room": "Den of Tides",
+  "exclude": [],
+  "enemies": [
+    "Search Ghost",
+    "Darkball"
+  ],
+  "bosses": []
+}

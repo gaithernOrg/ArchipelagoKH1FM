@@ -1,0 +1,15 @@
+{
+  "ard": "pp05.ard",
+  "world": "Neverland",
+  "world_id": 13,
+  "room": "Ship: Galley",
+  "exclude": [],
+  "enemies": [
+    "Search Ghost",
+    "Darkball",
+    "Pirate",
+    "Yellow Opera",
+    "Shadow"
+  ],
+  "bosses": []
+}

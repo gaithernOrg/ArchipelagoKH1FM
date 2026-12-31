@@ -1,0 +1,18 @@
+{
+  "ard": "pc02.ard",
+  "world": "Hollow Bastion",
+  "world_id": 15,
+  "room": "Castle Gates",
+  "exclude": [],
+  "enemies": [
+    "Shadow",
+    "Darkball",
+    "Wyvern",
+    "Defender",
+    "Large Body",
+    "Red Nocturne",
+    "Wizard",
+    "Air Soldier"
+  ],
+  "bosses": []
+}

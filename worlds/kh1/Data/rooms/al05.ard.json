@@ -1,0 +1,14 @@
+{
+  "ard": "al05.ard",
+  "world": "Agrabah",
+  "world_id": 8,
+  "room": "Agrabah: Bazaar",
+  "exclude": [],
+  "enemies": [
+    "Shadow",
+    "Bandit",
+    "Green Requiem",
+    "Darkball"
+  ],
+  "bosses": []
+}

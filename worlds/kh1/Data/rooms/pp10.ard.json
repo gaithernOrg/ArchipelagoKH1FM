@@ -1,0 +1,17 @@
+{
+  "ard": "pp10.ard",
+  "world": "Neverland",
+  "world_id": 13,
+  "room": "Clock Tower",
+  "exclude": [],
+  "enemies": [
+    "Search Ghost",
+    "Darkball",
+    "Wyvern",
+    "Air Pirate",
+    "Battleship"
+  ],
+  "bosses": [
+    "Phantom"
+  ]
+}

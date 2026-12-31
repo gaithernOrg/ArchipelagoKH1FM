@@ -1,0 +1,15 @@
+{
+  "ard": "pc08.ard",
+  "world": "Hollow Bastion",
+  "world_id": 15,
+  "room": "Base Level",
+  "exclude": [],
+  "enemies": [
+    "Wizard",
+    "Wyvern",
+    "Defender",
+    "Large Body",
+    "Darkball"
+  ],
+  "bosses": []
+}

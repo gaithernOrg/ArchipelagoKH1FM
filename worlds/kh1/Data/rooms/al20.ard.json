@@ -1,0 +1,11 @@
+{
+  "ard": "al20.ard",
+  "world": "Agrabah",
+  "world_id": 8,
+  "room": null,
+  "exclude": [],
+  "enemies": [],
+  "bosses": [
+    "Pot Centipede"
+  ]
+}

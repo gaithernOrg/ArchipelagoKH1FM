@@ -1,0 +1,18 @@
+{
+  "ard": "al03.ard",
+  "world": "Agrabah",
+  "world_id": 8,
+  "room": "Agrabah: Plaza",
+  "exclude": [],
+  "enemies": [
+    "Shadow",
+    "Bandit",
+    "Fat Bandit",
+    "Yellow Opera",
+    "Air Soldier",
+    "Soldier",
+    "Large Body",
+    "Darkball"
+  ],
+  "bosses": []
+}

@@ -1,0 +1,14 @@
+{
+  "ard": "ew22.ard",
+  "world": "End of the World",
+  "world_id": 16,
+  "room": "World Terminus: Atlantica",
+  "exclude": [],
+  "enemies": [
+    "Sea Neon",
+    "Sheltering Zone",
+    "Aquatank",
+    "Screwdiver"
+  ],
+  "bosses": []
+}

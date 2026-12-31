@@ -1,0 +1,12 @@
+{
+  "ard": "lm06.ard",
+  "world": "Atlantica",
+  "world_id": 9,
+  "room": "Undersea Garden",
+  "exclude": [],
+  "enemies": [
+    "Search Ghost",
+    "Sea Neon"
+  ],
+  "bosses": []
+}

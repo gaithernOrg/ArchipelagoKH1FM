@@ -1,0 +1,16 @@
+{
+  "ard": "lm04.ard",
+  "world": "Atlantica",
+  "world_id": 9,
+  "room": "Undersea Gorge",
+  "exclude": [],
+  "enemies": [
+    "Sea Neon",
+    "Search Ghost",
+    "Sheltering Zone",
+    "Screwdiver",
+    "Aquatank",
+    "Darkball"
+  ],
+  "bosses": []
+}

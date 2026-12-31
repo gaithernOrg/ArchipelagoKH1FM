@@ -1,0 +1,11 @@
+{
+  "ard": "tz07.ard",
+  "world": "Deep Jungle",
+  "world_id": 5,
+  "room": "Climbing Trees",
+  "exclude": [],
+  "enemies": [
+    "Powerwild"
+  ],
+  "bosses": []
+}

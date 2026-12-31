@@ -1,0 +1,18 @@
+{
+  "ard": "nm09.ard",
+  "world": "Halloween Town",
+  "world_id": 10,
+  "room": "Manor Ruins",
+  "exclude": [],
+  "enemies": [
+    "Wight Knight (Halloween Town)",
+    "Gargoyle (Halloween Town)",
+    "Shadow (Halloween Town)",
+    "Wizard (Halloween Town)",
+    "Search Ghost (Halloween Town)",
+    "Darkball (Halloween Town)"
+  ],
+  "bosses": [
+    "Oogie's Manor"
+  ]
+}

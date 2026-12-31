@@ -1,0 +1,13 @@
+{
+  "ard": "ew23.ard",
+  "world": "End of the World",
+  "world_id": 16,
+  "room": "World Terminus: Halloween Town",
+  "exclude": [],
+  "enemies": [
+    "Wight Knight (Halloween Town)",
+    "Gargoyle (Halloween Town)",
+    "Search Ghost (Halloween Town)"
+  ],
+  "bosses": []
+}

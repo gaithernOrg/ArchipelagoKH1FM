@@ -1,0 +1,13 @@
+{
+  "ard": "dh05.ard",
+  "world": "Awakening",
+  "world_id": 0,
+  "room": null,
+  "exclude": [],
+  "enemies": [
+    "Shadow"
+  ],
+  "bosses": [
+    "Darkside (Awakening)"
+  ]
+}

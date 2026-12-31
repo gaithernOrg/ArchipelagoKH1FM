@@ -1,0 +1,15 @@
+{
+  "ard": "al09.ard",
+  "world": "Agrabah",
+  "world_id": 8,
+  "room": "Cave: Entrance",
+  "exclude": [],
+  "enemies": [
+    "Fat Bandit",
+    "Bandit",
+    "Air Soldier",
+    "Wizard",
+    "Darkball"
+  ],
+  "bosses": []
+}

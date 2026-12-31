@@ -1,0 +1,19 @@
+{
+  "ard": "al06.ard",
+  "world": "Agrabah",
+  "world_id": 8,
+  "room": "Agrabah: Main Street",
+  "exclude": [],
+  "enemies": [
+    "Bandit",
+    "Shadow",
+    "Fat Bandit",
+    "Green Requiem",
+    "Yellow Opera",
+    "Air Soldier",
+    "Soldier",
+    "Large Body",
+    "Wizard"
+  ],
+  "bosses": []
+}

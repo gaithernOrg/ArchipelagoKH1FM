@@ -1,0 +1,698 @@
+{
+  "Air Pirate": {
+    "character_id": 320,
+    "model": "xa_ex_2210",
+    "motions": "xa_ex_2210",
+    "version": "",
+    "flies": true,
+    "is_boss": false
+  },
+  "Air Soldier": {
+    "character_id": 315,
+    "model": "xa_ex_2160",
+    "motions": "xa_ex_2160",
+    "version": "",
+    "flies": true,
+    "is_boss": false
+  },
+  "Angel Star": {
+    "character_id": 331,
+    "model": "xa_ex_2330",
+    "motions": "xa_ex_2330",
+    "version": "",
+    "flies": true,
+    "is_boss": false
+  },
+  "Aquatank": {
+    "character_id": 323,
+    "model": "xa_ex_2240",
+    "motions": "xa_ex_2240",
+    "version": "",
+    "flies": true,
+    "is_boss": false
+  },
+  "Bandit": {
+    "character_id": 308,
+    "model": "xa_ex_2090",
+    "motions": "xa_ex_2090",
+    "version": "",
+    "flies": false,
+    "is_boss": false
+  },
+  "Battleship": {
+    "character_id": 326,
+    "model": "xa_ex_2270",
+    "motions": "xa_ex_2270",
+    "version": "",
+    "flies": true,
+    "is_boss": false
+  },
+  "Bitsniper": {
+    "character_id": 336,
+    "model": "xa_ew_2010",
+    "motions": "xa_ew_2010",
+    "version": "",
+    "flies": true,
+    "is_boss": false
+  },
+  "Blue Rhapsody": {
+    "character_id": 311,
+    "model": "xa_ex_2120",
+    "motions": "xa_ex_2120",
+    "version": "",
+    "flies": true,
+    "is_boss": false
+  },
+  "Bouncywild": {
+    "character_id": 303,
+    "model": "xa_ex_2040",
+    "motions": "xa_ex_2040",
+    "version": "",
+    "flies": false,
+    "is_boss": false
+  },
+  "Darkball": {
+    "character_id": 327,
+    "model": "xa_ex_2280",
+    "motions": "xa_ex_2280",
+    "version": "",
+    "flies": true,
+    "is_boss": false
+  },
+  "Darkball (Halloween Town)": {
+    "character_id": 327,
+    "model": "xa_ex_2281",
+    "motions": "xa_ex_2280",
+    "version": "",
+    "flies": true,
+    "is_boss": false
+  },
+  "Defender": {
+    "character_id": 332,
+    "model": "xa_ex_2340",
+    "motions": "xa_ex_2340",
+    "version": "",
+    "flies": false,
+    "is_boss": false
+  },
+  "Fat Bandit": {
+    "character_id": 305,
+    "model": "xa_ex_2060",
+    "motions": "xa_ex_2060",
+    "version": "",
+    "flies": false,
+    "is_boss": false
+  },
+  "Gargoyle": {
+    "character_id": 321,
+    "model": "xa_ex_2220",
+    "motions": "xa_ex_2220",
+    "version": "",
+    "flies": true,
+    "is_boss": false
+  },
+  "Gargoyle (Halloween Town)": {
+    "character_id": 321,
+    "model": "xa_ex_2221",
+    "motions": "xa_ex_2220",
+    "version": "",
+    "flies": true,
+    "is_boss": false
+  },
+  "Green Requiem": {
+    "character_id": 313,
+    "model": "xa_ex_2140",
+    "motions": "xa_ex_2140",
+    "version": "",
+    "flies": true,
+    "is_boss": false
+  },
+  "Invisible": {
+    "character_id": 328,
+    "model": "xa_ex_2290",
+    "motions": "xa_ex_2290",
+    "version": "",
+    "flies": true,
+    "is_boss": false
+  },
+  "Large Body": {
+    "character_id": 304,
+    "model": "xa_ex_2050",
+    "motions": "xa_ex_2050",
+    "version": "",
+    "flies": false,
+    "is_boss": false
+  },
+  "Pirate": {
+    "character_id": 309,
+    "model": "xa_ex_2100",
+    "motions": "xa_ex_2100",
+    "version": "",
+    "flies": false,
+    "is_boss": false
+  },
+  "Powerwild": {
+    "character_id": 302,
+    "model": "xa_ex_2030",
+    "motions": "xa_ex_2030",
+    "version": "",
+    "flies": false,
+    "is_boss": false
+  },
+  "Red Nocturne": {
+    "character_id": 310,
+    "model": "xa_ex_2110",
+    "motions": "xa_ex_2110",
+    "version": "",
+    "flies": true,
+    "is_boss": false
+  },
+  "Screwdiver": {
+    "character_id": 324,
+    "model": "xa_ex_2250",
+    "motions": "xa_ex_2250",
+    "version": "",
+    "flies": true,
+    "is_boss": false
+  },
+  "Sea Neon": {
+    "character_id": 306,
+    "model": "xa_ex_2070",
+    "motions": "xa_ex_2070",
+    "version": "",
+    "flies": true,
+    "is_boss": false
+  },
+  "Search Ghost": {
+    "character_id": 322,
+    "model": "xa_ex_2230",
+    "motions": "xa_ex_2230",
+    "version": "",
+    "flies": true,
+    "is_boss": false
+  },
+  "Search Ghost (Halloween Town)": {
+    "character_id": 322,
+    "model": "xa_ex_2231",
+    "motions": "xa_ex_2230",
+    "version": "",
+    "flies": true,
+    "is_boss": false
+  },
+  "Shadow": {
+    "character_id": 301,
+    "model": "xa_ex_2020",
+    "motions": "xa_ex_2020",
+    "version": "",
+    "flies": false,
+    "is_boss": false
+  },
+  "Shadow (Halloween Town)": {
+    "character_id": 301,
+    "model": "xa_ex_2021",
+    "motions": "xa_ex_2020",
+    "version": "",
+    "flies": false,
+    "is_boss": false
+  },
+  "Sheltering Zone": {
+    "character_id": 307,
+    "model": "xa_ex_2080",
+    "motions": "xa_ex_2080",
+    "version": "",
+    "flies": true,
+    "is_boss": false
+  },
+  "Soldier": {
+    "character_id": 300,
+    "model": "xa_ex_2010",
+    "motions": "xa_ex_2010",
+    "version": "",
+    "flies": false,
+    "is_boss": false
+  },
+  "Wight Knight": {
+    "character_id": 319,
+    "model": "xa_ex_2200",
+    "motions": "xa_ex_2200",
+    "version": "",
+    "flies": false,
+    "is_boss": false
+  },
+  "Wight Knight (Halloween Town)": {
+    "character_id": 319,
+    "model": "xa_ex_2201",
+    "motions": "xa_ex_2200",
+    "version": "",
+    "flies": false,
+    "is_boss": false
+  },
+  "Wizard": {
+    "character_id": 314,
+    "model": "xa_ex_2150",
+    "motions": "xa_ex_2150",
+    "version": "",
+    "flies": true,
+    "is_boss": false
+  },
+  "Wizard (Halloween Town)": {
+    "character_id": 314,
+    "model": "xa_ex_2151",
+    "motions": "xa_ex_2150",
+    "version": "",
+    "flies": true,
+    "is_boss": false
+  },
+  "Wyvern": {
+    "character_id": 330,
+    "model": "xa_ex_2320",
+    "motions": "xa_ex_2320",
+    "version": "",
+    "flies": true,
+    "is_boss": false
+  },
+  "Yellow Opera": {
+    "character_id": 312,
+    "model": "xa_ex_2130",
+    "motions": "xa_ex_2130",
+    "version": "",
+    "flies": true,
+    "is_boss": false
+  },
+  "Ansem (First Fight)": {
+    "character_id": 536,
+    "model": "xa_ex_1630",
+    "motions": "xa_ex_1630",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Ansem (Second Fight)": {
+    "character_id": 536,
+    "model": "xa_ex_1630",
+    "motions": "xa_ex_1630",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Ansem-Riku": {
+    "character_id": 532,
+    "model": "xa_ex_1580",
+    "motions": "xa_ex_1580",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Anti-Sora": {
+    "character_id": 410,
+    "model": "xa_pp_3030",
+    "motions": "xa_pp_3030",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Behemoth": {
+    "character_id": 329,
+    "model": "xa_ex_2310",
+    "motions": "xa_ex_2310",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Captain Hook": {
+    "character_id": 512,
+    "model": "xa_pp_3000",
+    "motions": "xa_pp_3000",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Cave of Wonders Guardian": {
+    "character_id": 515,
+    "model": "xa_al_3060",
+    "motions": "xa_al_3060",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Cerberus": {
+    "character_id": 505,
+    "model": "xa_he_3020",
+    "motions": "xa_he_3020",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Chernabog": {
+    "character_id": 514,
+    "model": "xa_pc_3020",
+    "motions": "xa_pc_3020",
+    "version": "",
+    "requires_flight": true,
+    "is_boss": true
+  },
+  "Clayton": {
+    "character_id": 500,
+    "model": "xa_tz_3010",
+    "motions": "xa_tz_3010",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Cloud (Hades Cup)": {
+    "character_id": 519,
+    "model": "xa_ex_1150",
+    "motions": "xa_ex_1150",
+    "version": "cup",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Cloud (Hercules Cup)": {
+    "character_id": 519,
+    "model": "xa_ex_1150",
+    "motions": "xa_ex_1150",
+    "version": "cup",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Cloud (Olympus Coliseum)": {
+    "character_id": 519,
+    "model": "xa_ex_1150",
+    "motions": "xa_ex_1150",
+    "version": "story",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Darkside (Awakening)": {
+    "character_id": 400,
+    "model": "xa_di_3000",
+    "motions": "xa_di_3000",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Darkside (Destiny Islands)": {
+    "character_id": 400,
+    "model": "xa_di_3000",
+    "motions": "xa_di_3000",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Darkside (End of the World)": {
+    "character_id": 400,
+    "model": "xa_di_3000",
+    "motions": "xa_di_3000",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Dragon Maleficent": {
+    "character_id": 513,
+    "model": "xa_pc_3000",
+    "motions": "xa_pc_3000",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Genie Jafar": {
+    "character_id": 502,
+    "model": "xa_al_3020",
+    "motions": "xa_al_3020",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Giant Ursula": {
+    "character_id": 507,
+    "model": "xa_lm_3000",
+    "motions": "xa_lm_3000",
+    "version": "",
+    "requires_flight": true,
+    "is_boss": true
+  },
+  "Glut": {
+    "character_id": 510,
+    "model": "xa_lm_3030",
+    "motions": "xa_lm_3030",
+    "version": "",
+    "requires_flight": true,
+    "is_boss": true
+  },
+  "Guard Armor": {
+    "character_id": 401,
+    "model": "xa_tw_3000",
+    "motions": "xa_tw_3000",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Hades (Hades Cup)": {
+    "character_id": 516,
+    "model": "xa_he_1010",
+    "motions": "xa_he_1010",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Hades (Olympus Coliseum)": {
+    "character_id": 516,
+    "model": "xa_he_1010",
+    "motions": "xa_he_1010",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Hercules": {
+    "character_id": 520,
+    "model": "xa_ex_4010",
+    "motions": "xa_ex_4010",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Ice Titan": {
+    "character_id": 504,
+    "model": "xa_he_3010",
+    "motions": "xa_he_3010",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Jafar": {
+    "character_id": 501,
+    "model": "xa_al_3010",
+    "motions": "xa_al_3010",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Kurt Zisa": {
+    "character_id": 411,
+    "model": "xa_al_3050",
+    "motions": "xa_al_3050",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Leon (Hades Cup)": {
+    "character_id": 517,
+    "model": "xa_ex_1030",
+    "motions": "xa_ex_1030",
+    "version": "cup",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Leon (Pegasus Cup)": {
+    "character_id": 517,
+    "model": "xa_ex_1030",
+    "motions": "xa_ex_1030",
+    "version": "cup",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Leon (Traverse Town)": {
+    "character_id": 517,
+    "model": "xa_ex_1030",
+    "motions": "xa_ex_1030",
+    "version": "traverse_town",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Maleficent": {
+    "character_id": 529,
+    "model": "xa_ex_1090",
+    "motions": "xa_ex_1090",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Oogie Boogie": {
+    "character_id": 511,
+    "model": "xa_nm_3000",
+    "motions": "xa_nm_3000",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Oogie's Manor": {
+    "character_id": 527,
+    "model": "xa_nm_3010",
+    "motions": "xa_nm_3010",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Opposite Armor": {
+    "character_id": 402,
+    "model": "xa_tw_3010",
+    "motions": "xa_tw_3010",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Parasite Cage (Bowels)": {
+    "character_id": 408,
+    "model": "xa_pi_3000",
+    "motions": "xa_pi_3000",
+    "version": "bowels",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Parasite Cage (Stomach)": {
+    "character_id": 408,
+    "model": "xa_pi_3000",
+    "motions": "xa_pi_3000",
+    "version": "stomach",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Phantom": {
+    "character_id": 409,
+    "model": "xa_pp_3010",
+    "motions": "xa_pp_3010",
+    "version": "",
+    "requires_flight": true,
+    "is_boss": true
+  },
+  "Pot Centipede": {
+    "character_id": 407,
+    "model": "xa_al_3030",
+    "motions": "xa_al_3030",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Riku": {
+    "character_id": 531,
+    "model": "xa_ex_1160",
+    "motions": "xa_ex_1160",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Rock Titan": {
+    "character_id": 503,
+    "model": "xa_he_3000",
+    "motions": "xa_he_3000",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Sabor (Bamboo Thicket)": {
+    "character_id": 506,
+    "model": "xa_tz_3000",
+    "motions": "xa_tz_3000",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Sabor (Tree House)": {
+    "character_id": 506,
+    "model": "xa_tz_3000",
+    "motions": "xa_tz_3000",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Selphie": {
+    "character_id": 18,
+    "model": "xa_di_1020",
+    "motions": "xa_di_1020",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Sephiroth": {
+    "character_id": 538,
+    "model": "xa_ex_3000",
+    "motions": "xa_ex_3000",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Stealth Sneak": {
+    "character_id": 405,
+    "model": "xa_tz_3020",
+    "motions": "xa_tz_3020",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Tidus": {
+    "character_id": 13,
+    "model": "xa_di_1010",
+    "motions": "xa_di_1010",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Trickmaster": {
+    "character_id": 404,
+    "model": "xa_aw_3000",
+    "motions": "xa_aw_3000",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Unknown": {
+    "character_id": 539,
+    "model": "xa_ex_3010",
+    "motions": "xa_ex_3010",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Ursula": {
+    "character_id": 521,
+    "model": "xa_lm_1050",
+    "motions": "xa_lm_1050",
+    "version": "",
+    "requires_flight": true,
+    "is_boss": true
+  },
+  "Wakka": {
+    "character_id": 14,
+    "model": "xa_di_1030",
+    "motions": "xa_di_1030",
+    "version": "",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Yuffie (Hades Cup)": {
+    "character_id": 518,
+    "model": "xa_ex_1040",
+    "motions": "xa_ex_1040",
+    "version": "hades_cup",
+    "requires_flight": false,
+    "is_boss": true
+  },
+  "Yuffie (Pegasus Cup)": {
+    "character_id": 518,
+    "model": "xa_ex_1040",
+    "motions": "xa_ex_1040",
+    "version": "cup",
+    "requires_flight": false,
+    "is_boss": true
+  }
+}

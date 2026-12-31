@@ -1,0 +1,12 @@
+{
+  "ard": "ew17.ard",
+  "world": "End of the World",
+  "world_id": 16,
+  "room": "World Terminus: Traverse Town",
+  "exclude": [],
+  "enemies": [
+    "Soldier",
+    "Large Body"
+  ],
+  "bosses": []
+}

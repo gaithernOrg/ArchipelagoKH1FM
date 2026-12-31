@@ -1,0 +1,20 @@
+{
+  "ard": "aw05.ard",
+  "world": "Wonderland",
+  "world_id": 4,
+  "room": "Lotus Forest",
+  "exclude": [],
+  "enemies": [
+    "Shadow",
+    "Search Ghost",
+    "Soldier",
+    "Large Body",
+    "Red Nocturne",
+    "Blue Rhapsody",
+    "Yellow Opera",
+    "Wizard",
+    "Air Soldier",
+    "Darkball"
+  ],
+  "bosses": []
+}

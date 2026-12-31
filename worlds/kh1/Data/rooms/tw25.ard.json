@@ -1,0 +1,17 @@
+{
+  "ard": "tw25.ard",
+  "world": "Traverse Town",
+  "world_id": 3,
+  "room": "3rd District",
+  "exclude": [],
+  "enemies": [
+    "Soldier",
+    "Shadow",
+    "Red Nocturne",
+    "Blue Rhapsody",
+    "Air Soldier",
+    "Darkball",
+    "Defender"
+  ],
+  "bosses": []
+}

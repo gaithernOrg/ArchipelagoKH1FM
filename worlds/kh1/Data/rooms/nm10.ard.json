@@ -1,0 +1,11 @@
+{
+  "ard": "nm10.ard",
+  "world": "Halloween Town",
+  "world_id": 10,
+  "room": "Evil Playroom",
+  "exclude": [],
+  "enemies": [
+    "Search Ghost (Halloween Town)"
+  ],
+  "bosses": []
+}

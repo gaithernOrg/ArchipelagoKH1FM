@@ -1,0 +1,16 @@
+{
+  "ard": "pp09.ard",
+  "world": "Neverland",
+  "world_id": 13,
+  "room": "Pirate Ship",
+  "exclude": [],
+  "enemies": [
+    "Pirate",
+    "Air Pirate",
+    "Darkball",
+    "Battleship"
+  ],
+  "bosses": [
+    "Captain Hook"
+  ]
+}

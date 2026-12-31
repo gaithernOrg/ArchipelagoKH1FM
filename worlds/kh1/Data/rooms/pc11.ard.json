@@ -1,0 +1,18 @@
+{
+  "ard": "pc11.ard",
+  "world": "Hollow Bastion",
+  "world_id": 15,
+  "room": "Dungeon",
+  "exclude": [],
+  "enemies": [
+    "Shadow",
+    "Darkball",
+    "Defender",
+    "Red Nocturne",
+    "Blue Rhapsody",
+    "Yellow Opera",
+    "Green Requiem",
+    "Wizard"
+  ],
+  "bosses": []
+}

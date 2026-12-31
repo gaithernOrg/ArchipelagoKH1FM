@@ -1,0 +1,13 @@
+{
+  "ard": "di09.ard",
+  "world": "Destiny Islands",
+  "world_id": 1,
+  "room": "Seashore (Darkside Fight)",
+  "exclude": [],
+  "enemies": [
+    "Shadow"
+  ],
+  "bosses": [
+    "Darkside (Destiny Islands)"
+  ]
+}

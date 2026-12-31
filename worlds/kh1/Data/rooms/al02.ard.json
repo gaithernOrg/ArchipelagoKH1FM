@@ -1,0 +1,16 @@
+{
+  "ard": "al02.ard",
+  "world": "Agrabah",
+  "world_id": 8,
+  "room": "Desert: Cave",
+  "exclude": [],
+  "enemies": [
+    "Bandit",
+    "Fat Bandit",
+    "Air Soldier",
+    "Wyvern"
+  ],
+  "bosses": [
+    "Cave of Wonders Guardian"
+  ]
+}

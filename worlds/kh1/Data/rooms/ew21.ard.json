@@ -1,0 +1,12 @@
+{
+  "ard": "ew21.ard",
+  "world": "End of the World",
+  "world_id": 16,
+  "room": "World Terminus: Agrabah",
+  "exclude": [],
+  "enemies": [
+    "Fat Bandit",
+    "Bandit"
+  ],
+  "bosses": []
+}

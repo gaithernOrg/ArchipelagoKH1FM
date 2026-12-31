@@ -1,0 +1,13 @@
+{
+  "ard": "tw01.ard",
+  "world": "Traverse Town",
+  "world_id": 3,
+  "room": "1st District",
+  "exclude": [],
+  "enemies": [
+    "Shadow"
+  ],
+  "bosses": [
+    "Leon (Traverse Town)"
+  ]
+}

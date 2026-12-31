@@ -1,0 +1,16 @@
+{
+  "ard": "lm15.ard",
+  "world": "Atlantica",
+  "world_id": 9,
+  "room": "Triton's Palace",
+  "exclude": [],
+  "enemies": [
+    "Search Ghost",
+    "Screwdiver",
+    "Sea Neon",
+    "Sheltering Zone",
+    "Aquatank",
+    "Darkball"
+  ],
+  "bosses": []
+}

@@ -1,0 +1,20 @@
+{
+  "ard": "pi03.ard",
+  "world": "Monstro",
+  "world_id": 12,
+  "room": "Monstro: Stomach",
+  "exclude": [],
+  "enemies": [
+    "Large Body",
+    "Air Soldier",
+    "Powerwild",
+    "Bouncywild",
+    "Fat Bandit",
+    "Bandit",
+    "Pirate",
+    "Air Pirate"
+  ],
+  "bosses": [
+    "Parasite Cage (Stomach)"
+  ]
+}

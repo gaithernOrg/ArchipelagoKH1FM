@@ -1,0 +1,17 @@
+{
+  "ard": "al04.ard",
+  "world": "Agrabah",
+  "world_id": 8,
+  "room": "Agrabah: Alley",
+  "exclude": [],
+  "enemies": [
+    "Shadow",
+    "Bandit",
+    "Yellow Opera",
+    "Air Soldier",
+    "Large Body",
+    "Wizard",
+    "Darkball"
+  ],
+  "bosses": []
+}
