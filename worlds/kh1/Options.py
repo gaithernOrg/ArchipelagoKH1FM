@@ -550,28 +550,54 @@ class RandomizeBosses(Toggle):
     If on, most bosses are replaced with random other bosses, including those in the Olympus Coliseum cups,
     the super bosses, the required Glut fight, and Tidus, Selphie and Wakka.
 
-    A replacement has the HP and stats of the boss it replaces.
+    A replacement keeps its own HP and stats. If Scale Bosses to World is on, they are scaled to the level of the boss
+    it replaces.
 
     Logic does not take into account which boss is where.
     """
     display_name = "Randomize Bosses"
 
-class EnemyScaling(Toggle):
+class ScaleWorldsToSpheres(Toggle):
     """
     If on, every world, Olympus Coliseum cup and super boss gets a new battle level, which stays the same for the
     whole seed. The game's normal battle levels are handed out from lowest to highest, in the order places open up in
     the seed's logic. Places that open up at the same time are put in a random order.
 
-    Enemies get stronger or weaker, and give more or less EXP, depending on how far their world's new level is from its
-    normal one.
+    This changes nothing by itself: turn on Scale Enemies to World or Scale Bosses to World to make enemies follow the
+    new levels.
 
-    The stars on the world map show each world's new battle level, with one star for every two levels.
+    The stars on the world map then show each world's new battle level, with one star for every two levels.
 
-    Logic no longer expects you to have a number of other worlds before fighting somewhere, except for final Ansem.
-
-    The final Ansem fights, rare Heartless and mushrooms are not changed.
+    If all three scale options are on, logic no longer expects you to have a number of other worlds before fighting
+    somewhere, except for final Ansem.
     """
-    display_name = "Enemy Scaling"
+    display_name = "Scale Worlds to Spheres"
+
+class ScaleEnemiesToWorld(Toggle):
+    """
+    If on, regular Heartless have HP, stats and EXP that fit the place they are in.
+
+    If Randomize Enemies is on, a replacement is scaled to the level of the Heartless it replaces.
+
+    If Scale Worlds to Spheres is on, Heartless follow the new level of their world. If it is off, Heartless that are
+    not replaced stay as they are in the normal game.
+
+    Rare Heartless and mushrooms are not changed.
+    """
+    display_name = "Scale Enemies to World"
+
+class ScaleBossesToWorld(Toggle):
+    """
+    If on, bosses have HP, stats and EXP that fit the place they are in.
+
+    If Randomize Bosses is on, a replacement is scaled to the level of the boss it replaces. It keeps its own weaknesses.
+
+    If Scale Worlds to Spheres is on, bosses follow the new level of their world. If it is off, bosses that are not
+    replaced stay as they are in the normal game.
+
+    The final Ansem fights keep their normal level.
+    """
+    display_name = "Scale Bosses to World"
 
 class FourByThree(Toggle):
     """
@@ -913,7 +939,9 @@ class KH1Options(PerGameCommonOptions):
     one_hp: OneHP
     randomize_enemies: RandomizeEnemies
     randomize_bosses: RandomizeBosses
-    enemy_scaling: EnemyScaling
+    scale_worlds_to_spheres: ScaleWorldsToSpheres
+    scale_enemies_to_world: ScaleEnemiesToWorld
+    scale_bosses_to_world: ScaleBossesToWorld
     four_by_three: FourByThree
     auto_attack: AutoAttack
     beep_hack: BeepHack
@@ -1018,7 +1046,9 @@ kh1_option_groups = [
     OptionGroup("Enemies", [
         RandomizeEnemies,
         RandomizeBosses,
-        EnemyScaling,
+        ScaleWorldsToSpheres,
+        ScaleEnemiesToWorld,
+        ScaleBossesToWorld,
     ]),
     OptionGroup("Toggles", [
         EXPZeroInPool,

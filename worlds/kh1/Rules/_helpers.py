@@ -5,7 +5,7 @@ from rule_builder.rules import HasAnyCount, HasGroup, Or, Rule, True_
 from ..Items import item_name_groups
 from ..Options import RequiredLuckyEmblemsDoor, RequiredLuckyEmblemsEotW
 from ..Data import CHEST_KEYBLADES, WORLD_KEY_ITEMS
-from ._option_filters import ENEMY_SCALING_ON
+from ._option_filters import SCALE_BOSSES_TO_WORLD_ON, SCALE_ENEMIES_TO_WORLD_ON, SCALE_WORLDS_TO_SPHERES_ON
 from ._option_filters import ABOVE_BEGINNER, ABOVE_NORMAL, ABOVE_PROUD, EOTW_UNLOCK_LUCKY_EMBLEMS
 from ._option_filters import EVIDENCE_BUNDLE_OFF, EVIDENCE_BUNDLE_ON, FINAL_REST_DOOR_LUCKY_EMBLEMS
 from ._option_filters import FINAL_REST_DOOR_NOT_LUCKY_EMBLEMS, HALLOWEEN_TOWN_KEY_ITEM_BUNDLE_ON
@@ -46,7 +46,8 @@ def has_x_worlds_even_when_scaling_rule(num_of_worlds: int) -> Rule:
 
 
 def has_x_worlds_rule(num_of_worlds: int) -> Rule:
-    return has_x_worlds_even_when_scaling_rule(num_of_worlds) | ENEMY_SCALING_ON
+    everything_is_scaled = (SCALE_WORLDS_TO_SPHERES_ON, SCALE_ENEMIES_TO_WORLD_ON, SCALE_BOSSES_TO_WORLD_ON)
+    return has_x_worlds_even_when_scaling_rule(num_of_worlds) | everything_is_scaled
 
 
 def has_x_worlds_rule_pinned_to_beginner(num_of_worlds: int) -> Rule:

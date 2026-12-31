@@ -24,7 +24,7 @@ Screwdiver,324,xa_ex_2250,xa_ex_2250,,1,0,1,only fliers,ew22;lm01;lm03;lm04;lm05
 Sea Neon,306,xa_ex_2070,xa_ex_2070,,1,0,1,only fliers,ew22;lm01;lm02;lm03;lm04;lm05;lm06;lm07;lm08;lm15
 Search Ghost,322,xa_ex_2230,xa_ex_2230,,1,0,1,only fliers,aw01;aw02;aw04;aw05;aw07;aw08;aw09;he03;he04;he06;he07;lm01;lm02;lm03;lm04;lm05;lm06;lm07;lm08;lm10;lm11;lm12;lm13;lm15;pi04;pi05;pi06;pi08;pi10;pp01;pp02;pp03;pp04;pp05;pp06;pp07;pp10;tw02;tw05;tw06;tw18
 Search Ghost (Halloween Town),322,xa_ex_2231,xa_ex_2230,,1,0,1,only fliers,ew23;nm01;nm03;nm04;nm05;nm07;nm08;nm09;nm10
-Shadow,301,xa_ex_2020,xa_ex_2020,,0,0,1,,al03;al04;al05;al06;al07;al10;al11;al12;aw01;aw02;aw04;aw05;aw07;aw08;aw09;aw10;dh02;dh04;dh05;di01;di06;di09;ew10;ew31;he03;he04;he06;he07;pc02;pc04;pc05;pc07;pc10;pc11;pc15;pi04;pi05;pi06;pi07;pi08;pi10;pp01;pp02;pp03;pp04;pp05;pp06;pp07;tw01;tw02;tw03;tw05;tw07;tw08;tw18;tw25;tz01;tz03;tz12;tz13
+Shadow,301,xa_ex_2020,xa_ex_2020,,0,0,1,not Defender in tw07,al03;al04;al05;al06;al07;al10;al11;al12;aw01;aw02;aw04;aw05;aw07;aw08;aw09;aw10;dh02;dh04;dh05;di01;di06;di09;ew10;ew31;he03;he04;he06;he07;pc02;pc04;pc05;pc07;pc10;pc11;pc15;pi04;pi05;pi06;pi07;pi08;pi10;pp01;pp02;pp03;pp04;pp05;pp06;pp07;tw01;tw02;tw03;tw05;tw07;tw08;tw18;tw25;tz01;tz03;tz12;tz13
 Shadow (Halloween Town),301,xa_ex_2021,xa_ex_2020,,0,0,1,,nm01;nm03;nm04;nm05;nm07;nm09
 Sheltering Zone,307,xa_ex_2080,xa_ex_2080,,1,0,1,only fliers,ew22;lm01;lm03;lm04;lm05;lm07;lm15
 Soldier,300,xa_ex_2010,xa_ex_2010,,0,0,1,,al03;al06;aw01;aw02;aw04;aw05;aw07;aw08;aw09;aw10;ew17;he03;he06;pc04;pc07;pc15;pi04;pi08;pi10;tw02;tw03;tw05;tw06;tw08;tw18;tw25

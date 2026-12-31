@@ -62,8 +62,10 @@ GROUPS_NOT_TIED_TO_A_PLACE = {"Synth", "Accessory", "Augment"}
 
 
 def get_battle_levels(world, location_spheres):
-    if not world.options.enemy_scaling:
+    if not world.options.scale_enemies_to_world and not world.options.scale_bosses_to_world:
         return {}
+    if not world.options.scale_worlds_to_spheres:
+        return dict(NORMAL_LEVELS)
     tie_breaker = random.Random(f"{world.multiworld.seed} {world.player} battle levels")
     first_spheres = get_first_spheres(location_spheres)
     return shuffle_levels(first_spheres, tie_breaker)

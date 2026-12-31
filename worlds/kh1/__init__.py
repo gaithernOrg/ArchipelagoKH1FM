@@ -146,7 +146,7 @@ class KH1World(World):
 
     def write_battle_levels(self, spoiler_handle) -> None:
         battle_levels = self.get_battle_levels()
-        if not battle_levels:
+        if not battle_levels or not self.options.scale_worlds_to_spheres:
             return
         spoiler_handle.write(f"\nBattle levels ({self.player_name}):\n")
         for place_name, level in battle_levels.items():
@@ -787,7 +787,6 @@ class KH1World(World):
             "goofy_weapon_stats": str(self.options.goofy_weapon_stats.current_key),
             "halloween_town_key_item_bundle": bool(self.options.halloween_town_key_item_bundle),
             "slides_bundle": bool(self.options.slides_bundle),
-            "enemy_scaling": bool(self.options.enemy_scaling),
             "evidence_bundle": bool(self.options.evidence_bundle),
             "skip_hundred_acre_wood_minigames": bool(self.options.skip_hundred_acre_wood_minigames),
             "individual_spell_level_costs": bool(self.options.individual_spell_level_costs),
@@ -812,6 +811,9 @@ class KH1World(World):
             "puppy_value": int(self.options.puppy_value.value),
             "randomize_bosses": bool(self.options.randomize_bosses),
             "randomize_enemies": bool(self.options.randomize_enemies),
+            "scale_bosses_to_world": bool(self.options.scale_bosses_to_world),
+            "scale_enemies_to_world": bool(self.options.scale_enemies_to_world),
+            "scale_worlds_to_spheres": bool(self.options.scale_worlds_to_spheres),
             "randomize_ap_costs": str(self.options.randomize_ap_costs.current_key),
             "randomize_emblem_pieces": bool(self.options.randomize_emblem_pieces),
             "randomize_party_member_starting_accessories": bool(self.options.randomize_party_member_starting_accessories),
