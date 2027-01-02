@@ -11,7 +11,7 @@ def build_door_rules() -> dict[str, Rule]:
     completed_phils_training = Has("Olympus Coliseum Phil's Training Training Complete")
     completed_preliminaries = Has("Olympus Coliseum Preliminaries Preliminiaries Complete")
     defeated_cerberus = Has("Olympus Coliseum Cerberus Defeated Cerberus")
-    final_matches_rule = defeated_cerberus & all_cups & X_WORLDS_8
+    final_matches_rule = defeated_cerberus & all_cups
 
     return {
         "Olympus Coliseum Lobby Phil's Training Entrance": tried_to_push_stone,
@@ -20,7 +20,7 @@ def build_door_rules() -> dict[str, Rule]:
         "Olympus Coliseum Lobby Phil Cup Entrance": defeated_cerberus & Has("Phil Cup"),
         "Olympus Coliseum Lobby Pegasus Cup Entrance": defeated_cerberus & Has("Pegasus Cup"),
         "Olympus Coliseum Lobby Hercules Cup Entrance": defeated_cerberus & Has("Hercules Cup") & X_WORLDS_4,
-        "Olympus Coliseum Lobby Hades Cup Entrance": final_matches_rule & DEFENSIVE_TOOLS,
+        "Olympus Coliseum Lobby Hades Cup Entrance": final_matches_rule & X_WORLDS_8 & DEFENSIVE_TOOLS,
         "Olympus Coliseum Lobby Gold Match Entrance": final_matches_rule,
         "Olympus Coliseum Lobby Platinum Match Entrance": final_matches_rule,
     }

@@ -3,7 +3,7 @@ from rule_builder.rules import Has, HasAll, Rule
 from ._helpers import COMBO_MASTER, DODGE_ROLL_AND_AIR_GUARD, DUMBO_SKIP
 from ._helpers import DUMBO_SUMMON, EMBLEMS, GLIDE, HIGH_JUMP
 from ._helpers import HIGH_JUMP_2, HIGH_JUMP_3, HIGH_JUMP_AND_GLIDE
-from ._helpers import X_WORLDS_8, by_difficulty, has_key_item_rule
+from ._helpers import by_difficulty, has_key_item_rule
 
 
 def build_door_rules() -> dict[str, Rule]:
@@ -49,7 +49,7 @@ def build_event_rules() -> dict[str, Rule]:
         "Hollow Bastion Entrance Hall Escaped": defeated_ansem_riku,
         "Hollow Bastion Rising Falls Beast Joined": escaped,
         "Hollow Bastion Dark Depths Keyhole Sealed": defeated_behemoth,
-        "Hollow Bastion Castle Chapel (Portal) Defeated Unknown": keyhole_sealed & X_WORLDS_8,
+        "Hollow Bastion Castle Chapel (Portal) Defeated Unknown": keyhole_sealed,
     }
 
 
