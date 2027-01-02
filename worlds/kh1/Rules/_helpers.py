@@ -105,25 +105,6 @@ def has_oogie_manor_rule() -> Rule:
     )
 
 
-def has_item_workshop_rule() -> Rule:
-    return by_difficulty(
-        beginner=Has("Green Trinity"),
-        proud=Has("High Jump", count=2) | (can_dumbo_skip_rule() & Has("Summon Anywhere")),
-    )
-
-
-def has_parasite_cage_rule() -> Rule:
-    return (
-        Has("Monstro")
-        & by_difficulty(
-            beginner=Has("High Jump"),
-            normal=Has("Progressive Glide"),
-            proud=can_dumbo_skip_rule() & Has("Summon Anywhere"),
-        )
-        & has_x_worlds_rule(3)
-    )
-
-
 def has_key_item_rule(key_item: str) -> Rule:
     clauses: list[Rule] = [
         Has(key_item),
@@ -170,7 +151,6 @@ X_WORLDS_3 = has_x_worlds_rule(3)
 X_WORLDS_4 = has_x_worlds_rule(4)
 X_WORLDS_6 = has_x_worlds_rule(6)
 X_WORLDS_8 = has_x_worlds_rule(8)
-PARASITE_CAGE = has_parasite_cage_rule()
 BASIC_TOOLS = has_basic_tools_rule()
 DEFENSIVE_TOOLS = has_defensive_tools_rule()
 HIGH_JUMP = Has("High Jump")
