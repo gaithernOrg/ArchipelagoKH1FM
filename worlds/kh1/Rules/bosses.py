@@ -1,7 +1,7 @@
-from rule_builder.rules import Has, HasAll, HasAny, HasAnyCount, HasGroup, Rule, True_
+from rule_builder.rules import Has, HasAll, HasAny, HasAnyCount, HasGroup, Rule
 
-from ._helpers import BASIC_TOOLS, DEFENSIVE_TOOLS, by_difficulty
-from ._helpers import has_all_magic_lvx_rule, has_offensive_magic_rule
+from ._helpers import BASIC_TOOLS, DEFENSIVE_TOOLS, X_WORLDS_8, ALWAYS_TRUE
+from ._helpers import by_difficulty, has_all_magic_lvx_rule, has_offensive_magic_rule
 
 
 def build_boss_rules() -> dict[str, Rule]:
@@ -46,7 +46,7 @@ def build_boss_rules() -> dict[str, Rule]:
         "Opposite Armor": basic_tools_on_beginner,
         "Crank Tower": basic_tools_on_beginner,
         "Trickmaster": basic_tools_on_beginner,
-        "Leon (1st District)": True_(),
+        "Leon (1st District)": ALWAYS_TRUE,
         "Cerberus (After Prelims)": basic_tools_on_beginner,
         "Behemoth (Hades Cup)": basic_tools_on_beginner,
         "Cerberus (Hades Cup)": basic_tools_on_beginner,
@@ -61,21 +61,21 @@ def build_boss_rules() -> dict[str, Rule]:
         "Rock Titan": basic_tools_on_beginner,
         "Ice Titan": basic_tools_on_beginner & DEFENSIVE_TOOLS & guard_below_minimal,
         "Sephiroth": basic_tools_on_beginner & DEFENSIVE_TOOLS,
-        "Sabor (Tree House)": True_(),
+        "Sabor (Tree House)": ALWAYS_TRUE,
         "Sabor (Bamboo Thicket)": basic_tools_on_beginner,
         "Clayton": basic_tools_on_beginner,
         "Pot Centipede": basic_tools_on_beginner,
         "Cave of Wonders Guardian": basic_tools_on_beginner,
         "Jafar": basic_tools_on_beginner,
         "Genie Jafar": basic_tools_on_beginner,
-        "Kurt Zisa": basic_tools_on_beginner & DEFENSIVE_TOOLS & kurt_zisa_magic,
-        "Selphie": True_(),
-        "Tidus": True_(),
-        "Wakka": True_(),
-        "Riku (Destiny Islands)": True_(),
+        "Kurt Zisa": basic_tools_on_beginner & DEFENSIVE_TOOLS & X_WORLDS_8 & kurt_zisa_magic,
+        "Selphie": ALWAYS_TRUE,
+        "Tidus": ALWAYS_TRUE,
+        "Wakka": ALWAYS_TRUE,
+        "Riku (Destiny Islands)": ALWAYS_TRUE,
         "Parasite Cage (Bowels)": basic_tools_on_beginner,
         "Parasite Cage (Stomach)": basic_tools_on_beginner,
-        "Glut": True_(),
+        "Glut": ALWAYS_TRUE,
         "Ursula": basic_tools_on_beginner & offensive_magic,
         "Giant Ursula": basic_tools_on_beginner & offensive_magic,
         "Oogie Boogie": basic_tools_on_beginner,

@@ -3,7 +3,7 @@ from rule_builder.rules import Has, HasAll, Rule
 from ._helpers import COMBO_MASTER, DODGE_ROLL_AND_AIR_GUARD, DUMBO_SKIP
 from ._helpers import DUMBO_SUMMON, GLIDE
 from ._helpers import HIGH_JUMP, HIGH_JUMP_2, HIGH_JUMP_3
-from ._helpers import HIGH_JUMP_AND_GLIDE, HIGH_JUMP_OR_GLIDE, X_WORLDS_8, by_difficulty
+from ._helpers import HIGH_JUMP_AND_GLIDE, HIGH_JUMP_OR_GLIDE, by_difficulty
 
 
 def build_door_rules() -> dict[str, Rule]:
@@ -51,7 +51,7 @@ def build_event_rules() -> dict[str, Rule]:
         "Agrabah Main Street Defeated Pot Centipede": jasmine_missing & all_gates_opened,
         "Agrabah Desert Cave Defeated Cave of Wonders Guardian": defeated_pot_centipede,
         "Agrabah Aladdin's House Keyhole Sealed": escaped,
-        "Agrabah Desert Defeated Kurt Zisa": keyhole_sealed & X_WORLDS_8,
+        "Agrabah Desert Defeated Kurt Zisa": keyhole_sealed,
     }
 
 
